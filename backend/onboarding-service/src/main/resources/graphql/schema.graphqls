@@ -1,0 +1,147 @@
+"""
+KYC-Lite read-only GraphQL surface.
+
+The REST API remains the system of record for everything that changes state; this
+schema exists for the read shapes REST serves badly. Fetching an application with its
+beneficial owners, tax residencies and audit trail is four REST round trips or one
+over-fetching endpoint, and here it is one query that asks for exactly what the caller
+needs.
+
+Nothing that mutates is exposed. A four-eyes approval carries too many preconditions to
+sit behind a generic mutation field, and splitting the workflow across two protocols
+would mean maintaining two sets of the same controls.
+
+Monetary amounts and timestamps are Strings on purpose: an exact decimal must not be
+coerced through a float, and ISO-8601 instants are unambiguous without a custom scalar.
+"""
+
+type Query {
+    "One case file with whatever nested detail the caller selects."
+    application(id: ID!): Application
+
+    "The applications queue, filtered the same way as GET /api/v1/applications."
+    applications(
+        status: ApplicationStatus,
+        riskRating: RiskRating,
+        page: Int = 0,
+        size: Int = 20
+    ): ApplicationPage!
+}
+
+type ApplicationPage {
+    content: [Application!]!
+    page: Int!
+    size: Int!
+    totalElements: Int!
+    totalPages: Int!
+}
+
+type Application {
+    id: ID!
+    legalName: String!
+    entityType: EntityType!
+    countryOfIncorporation: String!
+    countryOfOperation: String!
+    industryCode: String!
+
+    "Exact decimal, rendered as a string to avoid float coercion."
+    annualTurnoverUsd: String!
+    "Exact decimal, rendered as a string to avoid float coercion."
+    expectedMonthlyVolumeUsd: String!
+
+    "True when the applicant itself is a politically exposed person."
+    pep: Boolean!
+    ownershipLayers: Int!
+    status: ApplicationStatus!
+
+    "0-100 Customer Risk Assessment score; null until the case is first scored."
+    riskScore: Int
+    riskRating: RiskRating
+    makerId: String!
+    checkerId: String
+
+    "ISO-8601 instant."
+    createdAt: String!
+    "ISO-8601 instant."
+    updatedAt: String!
+    version: Int!
+
+    "Batch loaded across the whole page; see ApplicationGraphQlController."
+    beneficialOwners: [BeneficialOwner!]!
+    taxResidencies: [TaxResidency!]!
+    auditEvents: [AuditEvent!]!
+}
+
+type BeneficialOwner {
+    id: ID!
+    fullName: String!
+    "ISO-8601 date."
+    dateOfBirth: String!
+    nationality: String!
+    ownershipPercentage: String!
+    pep: Boolean!
+    "True when this owner holds 25 per cent or more."
+    controllingStake: Boolean!
+}
+
+type TaxResidency {
+    id: ID!
+    country: String!
+    tin: String!
+    crsReportable: Boolean!
+    fatcaReportable: Boolean!
+}
+
+type AuditEvent {
+    id: ID!
+    eventType: AuditEventType!
+    fromStatus: ApplicationStatus
+    toStatus: ApplicationStatus
+    actorId: String!
+    actorRole: Role!
+    "JSON snapshot of what the actor supplied."
+    payloadJson: String
+    "ISO-8601 instant."
+    occurredAt: String!
+}
+
+enum EntityType {
+    SOLE_PROPRIETOR
+    PRIVATE_LIMITED
+    PUBLIC_LISTED
+    PARTNERSHIP
+    TRUST
+    NGO
+}
+
+enum ApplicationStatus {
+    DRAFT
+    SUBMITTED
+    SCREENING
+    PENDING_APPROVAL
+    APPROVED
+    REJECTED
+}
+
+enum RiskRating {
+    LOW
+    MEDIUM
+    HIGH
+}
+
+enum Role {
+    MAKER
+    CHECKER
+}
+
+enum AuditEventType {
+    APPLICATION_CREATED
+    APPLICATION_UPDATED
+    APPLICATION_SUBMITTED
+    SCREENING_COMPLETED
+    SCREENING_DEFERRED
+    RISK_ASSESSED
+    HIT_DISPOSITIONED
+    APPLICATION_APPROVED
+    APPLICATION_REJECTED
+}
