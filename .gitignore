@@ -1,0 +1,35 @@
+# Build output
+target/
+dist/
+build/
+*.jar
+*.war
+
+# Dependencies
+node_modules/
+.m2/
+
+# Test and coverage output
+coverage/
+*.exec
+surefire-reports/
+failsafe-reports/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local tooling and secrets
+.env
+.env.local
+.devenv.sh
+compose-logs.txt
+*.log
