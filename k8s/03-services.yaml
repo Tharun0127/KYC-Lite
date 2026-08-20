@@ -1,0 +1,300 @@
+# =============================================================================
+# The two Spring Boot services.
+#
+# Both follow the same shape: a Deployment with liveness, readiness and startup
+# probes wired to Actuator, a ClusterIP Service, and an HPA.
+#
+# The three probes do different jobs and the distinction matters:
+#   startup   - "has it finished booting?" Its failureThreshold buys the JVM the
+#               time it needs without forcing the liveness probe to be lax.
+#   readiness - "can it serve?" Includes the database, so a service that has
+#               lost Oracle is pulled from the Service endpoints instead of
+#               receiving requests it cannot answer.
+#   liveness  - "is it wedged?" Deliberately does not include the database: a
+#               database outage should remove the pod from rotation, not restart
+#               every pod in a loop.
+# =============================================================================
+apiVersion: v1
+kind: Service
+metadata:
+  name: screening-service
+  namespace: kyc-lite
+  labels:
+    app.kubernetes.io/name: screening-service
+    app.kubernetes.io/part-of: kyc-lite
+spec:
+  type: ClusterIP
+  selector:
+    app.kubernetes.io/name: screening-service
+  ports:
+    - name: http
+      port: 8082
+      targetPort: http
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: screening-service
+  namespace: kyc-lite
+  labels:
+    app.kubernetes.io/name: screening-service
+    app.kubernetes.io/part-of: kyc-lite
+spec:
+  replicas: 2
+  revisionHistoryLimit: 5
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: screening-service
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      # Never drop below the desired count: the onboarding service calls this
+      # one synchronously during a submission.
+      maxUnavailable: 0
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: screening-service
+        app.kubernetes.io/part-of: kyc-lite
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "8082"
+        prometheus.io/path: "/actuator/prometheus"
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        fsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: screening-service
+          image: ghcr.io/tharun0127/kyc-lite/screening-service:develop
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8082
+          envFrom:
+            - configMapRef:
+                name: kyc-config
+          env:
+            - name: SPRING_DATASOURCE_USERNAME
+              valueFrom:
+                secretKeyRef:
+                  name: kyc-secrets
+                  key: SPRING_DATASOURCE_USERNAME_SCREENING
+            - name: SPRING_DATASOURCE_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: kyc-secrets
+                  key: SPRING_DATASOURCE_PASSWORD_SCREENING
+          startupProbe:
+            httpGet:
+              path: /actuator/health/liveness
+              port: http
+            periodSeconds: 5
+            # Up to 150 seconds to boot and run migrations before anything else
+            # starts judging the pod.
+            failureThreshold: 30
+          readinessProbe:
+            httpGet:
+              path: /actuator/health/readiness
+              port: http
+            periodSeconds: 10
+            timeoutSeconds: 3
+            failureThreshold: 3
+          livenessProbe:
+            httpGet:
+              path: /actuator/health/liveness
+              port: http
+            periodSeconds: 20
+            timeoutSeconds: 3
+            failureThreshold: 3
+          resources:
+            requests:
+              cpu: "250m"
+              # The in-memory sanctions index lives in the heap, so the request
+              # is sized for the list rather than for the code.
+              memory: "768Mi"
+            limits:
+              cpu: "1"
+              memory: "1536Mi"
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+          volumeMounts:
+            # A read-only root filesystem still needs somewhere for the JVM to
+            # write its temporary files.
+            - name: tmp
+              mountPath: /tmp
+      volumes:
+        - name: tmp
+          emptyDir: {}
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: screening-service
+  namespace: kyc-lite
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: screening-service
+  minReplicas: 2
+  maxReplicas: 6
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 70
+  behavior:
+    scaleDown:
+      # Screening load is bursty; a long window stops the autoscaler flapping
+      # between two and six replicas over a single batch of submissions.
+      stabilizationWindowSeconds: 300
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: onboarding-service
+  namespace: kyc-lite
+  labels:
+    app.kubernetes.io/name: onboarding-service
+    app.kubernetes.io/part-of: kyc-lite
+spec:
+  type: ClusterIP
+  selector:
+    app.kubernetes.io/name: onboarding-service
+  ports:
+    - name: http
+      port: 8081
+      targetPort: http
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: onboarding-service
+  namespace: kyc-lite
+  labels:
+    app.kubernetes.io/name: onboarding-service
+    app.kubernetes.io/part-of: kyc-lite
+spec:
+  replicas: 2
+  revisionHistoryLimit: 5
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: onboarding-service
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 0
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: onboarding-service
+        app.kubernetes.io/part-of: kyc-lite
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "8081"
+        prometheus.io/path: "/actuator/prometheus"
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        fsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: onboarding-service
+          image: ghcr.io/tharun0127/kyc-lite/onboarding-service:develop
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8081
+          envFrom:
+            - configMapRef:
+                name: kyc-config
+          env:
+            - name: SPRING_DATASOURCE_USERNAME
+              valueFrom:
+                secretKeyRef:
+                  name: kyc-secrets
+                  key: SPRING_DATASOURCE_USERNAME_ONBOARDING
+            - name: SPRING_DATASOURCE_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: kyc-secrets
+                  key: SPRING_DATASOURCE_PASSWORD_ONBOARDING
+            - name: KYC_JWT_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: kyc-secrets
+                  key: KYC_JWT_SECRET
+          startupProbe:
+            httpGet:
+              path: /actuator/health/liveness
+              port: http
+            periodSeconds: 5
+            failureThreshold: 30
+          readinessProbe:
+            httpGet:
+              path: /actuator/health/readiness
+              port: http
+            periodSeconds: 10
+            timeoutSeconds: 3
+            failureThreshold: 3
+          livenessProbe:
+            httpGet:
+              path: /actuator/health/liveness
+              port: http
+            periodSeconds: 20
+            timeoutSeconds: 3
+            failureThreshold: 3
+          resources:
+            requests:
+              cpu: "250m"
+              memory: "512Mi"
+            limits:
+              cpu: "1"
+              memory: "1Gi"
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+          volumeMounts:
+            - name: tmp
+              mountPath: /tmp
+      volumes:
+        - name: tmp
+          emptyDir: {}
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: onboarding-service
+  namespace: kyc-lite
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: onboarding-service
+  minReplicas: 2
+  maxReplicas: 6
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 70
+  behavior:
+    scaleDown:
+      stabilizationWindowSeconds: 300
