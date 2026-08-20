@@ -1,0 +1,501 @@
+source_list,source_uid,primary_name,subject_type,aliases,countries,programs,remarks
+OFAC_SDN,900001,Orion Maritime Logistics Limited,ENTITY,Orion Maritime Logistics Ltd|OML Shipping|Orion Marine Logistics,RU|CY,UKRAINE-EO13662|RUSSIA-EO14024,Designated for operating in the shipping sector of the Russian Federation economy.
+OFAC_SDN,900002,Volkov Petrochemical Trading LLC,ENTITY,Volkov Petrochemicals|VPT Trading|Volkov Petrochemical Trading Company,RU|AE,RUSSIA-EO14024,Facilitated sanctions evasion using front companies registered in the United Arab Emirates.
+OFAC_SDN,900003,Dmitri Semyonovich Volkov,INDIVIDUAL,Dmitry Volkov|Dmitrii S. Volkov|D. S. Volkov,RU,RUSSIA-EO14024|GLOMAG,"Owned or controlled, directly or indirectly, by a blocked person."
+UN_CONSOLIDATED,UN-900004,Zagros Precision Tools Company,ENTITY,Zagros Precision Tools|ZPT Co,IR,UN-1267|NPWMD,Involved in the procurement of controlled goods routed through Turkiye.
+OFAC_SDN,900005,Kyaw Min Aung,INDIVIDUAL,Kyaw Min Aung|U Kyaw Min Aung,MM,BURMA-EO14014,Provided material support to a designated shipping network.
+OFAC_SDN,910000,Onyx Insurance Pvt Ltd,ENTITY,Onyx Insurance Pvt|OIP Pvt,CN,DPRK3,Involved in the procurement of controlled goods routed through China.
+OFAC_SDN,910001,Euphrates Investments Inc,ENTITY,Euphrates Investments|EII Investments,PA,GLOMAG,Provided material support to a designated shipping network.
+OFAC_SDN,910002,Transglobal Precision Tools LLC,ENTITY,Transglobal Precision Tools,IQ|KP,CYBER2|LIBYA3,Provided material support to a designated shipping network.
+OFAC_SDN,910003,Delta Machinery Inc,ENTITY,Delta Machinery,BY,IFSR,Facilitated sanctions evasion using front companies registered in Belarus.
+OFAC_SDN,910004,Nestor Vasilyevich Song-Chol,INDIVIDUAL,"Nestor Song-Chol|Song-Chol, Nestor",ZW,SDGT,Acting for or on behalf of a previously designated entity in Zimbabwe.
+OFAC_SDN,910005,Golden Triangle Insurance B.V.,ENTITY,Golden Triangle Insurance|GTI Insurance,CU,VENEZUELA|IRAN-CON-ARMS-EO,Provided material support to a designated shipping network.
+OFAC_SDN,910006,Tariq Ghorbani,INDIVIDUAL,"Ghorbani, Tariq|T. Ghorbani",ZW,SOMALIA,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910007,Golden Triangle Marine Corporation,ENTITY,Golden Triangle Marine,AE,SOMALIA,Acting for or on behalf of a previously designated entity in the United Arab Emirates.
+OFAC_SDN,910008,Zagros Refining Limited,ENTITY,Zagros Refining,HK,UKRAINE-EO13662,Acting for or on behalf of a previously designated entity in Hong Kong SAR.
+UN_CONSOLIDATED,UN-910009,Pak Cabello,INDIVIDUAL,"Cabello, Pak",BY,UN-1988,Facilitated sanctions evasion using front companies registered in Belarus.
+OFAC_SDN,910010,Kim Song-Chol,INDIVIDUAL,"Song-Chol, Kim",LY,SDNTK,Involved in the procurement of controlled goods routed through Libya.
+OFAC_SDN,910011,Rakhine Metals Limited,ENTITY,Rakhine Metals|RML Metals,CU|CY,SYRIA|SDGT,Provided material support to a designated shipping network.
+OFAC_SDN,910012,Kamran Petrovich Haddad,INDIVIDUAL,Kamran Haddad|K. Haddad,MM,BURMA-EO14014,Acting for or on behalf of a previously designated entity in Myanmar.
+OFAC_SDN,910013,Baltic Petrochemical Pte Ltd,ENTITY,BPP Pte,CY|ML,LIBYA3,Designated for operating in the energy sector of the Cyprus economy.
+OFAC_SDN,910014,Hlaing Ivanovich Hyon,INDIVIDUAL,Hlaing Hyon|H. Hyon,AE,CYBER2,Acting for or on behalf of a previously designated entity in the United Arab Emirates.
+OFAC_SDN,910015,Zahra Anatolyevich Medvedev,INDIVIDUAL,"Zahra Medvedev|Medvedev, Zahra",CN,BELARUS-EO14038,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910016,Vega Maritime PLC,ENTITY,Vega Maritime,ML,NPWMD,Acting for or on behalf of a previously designated entity in Mali.
+OFAC_SDN,910017,Mandalay Freight Corporation,ENTITY,Mandalay Freight|MFC Freight,BY|SY,VENEZUELA,Involved in the procurement of controlled goods routed through Belarus.
+OFAC_SDN,910018,Kerch Freight Inc,ENTITY,Kerch Freight,RU,UKRAINE-EO13662,Provided material support to a designated shipping network.
+OFAC_SDN,910019,Volkov Industries PLC,ENTITY,Volkov Industries|Volkov Industreis PLC,HK,DPRK3,Designated for operating in the financial services sector of the Hong Kong SAR economy.
+OFAC_SDN,910020,Ural Bank Pvt Ltd,ENTITY,UBP Pvt,SD|ML,LIBYA3|YEMEN,Involved in the procurement of controlled goods routed through Sudan.
+OFAC_SDN,910021,Grozny Machinery LLC,ENTITY,,BY|SD,LIBYA3,Facilitated sanctions evasion using front companies registered in Belarus.
+OFAC_SDN,910022,Ural Trading Limited,ENTITY,Ural Trading,BY|CY,LIBYA3,Designated for operating in the technology sector of the Belarus economy.
+OFAC_SDN,910023,Diosdado Nikolaevich Ghorbani,INDIVIDUAL,"Diosdado Ghorbani|Ghorbani, Diosdado",IQ,IRAQ2,Provided material support to a designated shipping network.
+OFAC_SDN,910024,Nabil Petrovich Yong-Chol,INDIVIDUAL,"Nabil Yong-Chol|Yong-Chol, Nabil|N. Yong-Chol",SY,CYBER2,Provided material support to a designated shipping network.
+OFAC_SDN,910025,Damask Metals Group,ENTITY,Damask Metals,VE|MM,DPRK3,Provided material support to a designated shipping network.
+UN_CONSOLIDATED,UN-910026,Ural Precision Tools Company,ENTITY,,YE,UN-1267,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910027,Carlos Petrovich Orlov,INDIVIDUAL,"Carlos Orlov|Orlov, Carlos|C. Orlov",IR,IRAQ2,Acting for or on behalf of a previously designated entity in Iran.
+UN_CONSOLIDATED,UN-910028,Vega Industries S.A.,ENTITY,,SY,UN-1718,Facilitated sanctions evasion using front companies registered in Syria.
+OFAC_SDN,910029,Hlaing Anatolyevich Petrov,INDIVIDUAL,"Hlaing Petrov|Petrov, Hlaing|H. Petrov",VE,BELARUS-EO14038,Designated for operating in the energy sector of the Venezuela economy.
+OFAC_SDN,910030,Zarya Metals Pvt Ltd,ENTITY,,KP,TCO|GLOMAG,Designated for operating in the metals and mining sector of the the DPRK economy.
+OFAC_SDN,910031,Tundra Capital S.A.,ENTITY,Tundra Capital,CY,BURMA-EO14014,Involved in the procurement of controlled goods routed through Cyprus.
+OFAC_SDN,910032,Sepid Machinery Company,ENTITY,Sepid Machinery,IQ,SDGT,Designated for operating in the defence sector of the Iraq economy.
+UN_CONSOLIDATED,UN-910033,Tundra Machinery Group,ENTITY,,CN|SD,UN-1988,Provided material support to a designated shipping network.
+OFAC_SDN,910034,Min Naderi,INDIVIDUAL,"Naderi, Min|M. Naderi",BY,DPRK3,Acting for or on behalf of a previously designated entity in Belarus.
+OFAC_SDN,910035,Aleksandr Viktorovich Naderi,INDIVIDUAL,Aleksandr Naderi|A. Naderi,MM,NPWMD,Designated for operating in the energy sector of the Myanmar economy.
+OFAC_SDN,910036,Pavel Nikolaevich Cabello,INDIVIDUAL,"Pavel Cabello|Cabello, Pavel",CN,VENEZUELA,Acting for or on behalf of a previously designated entity in China.
+OFAC_SDN,910037,Choe Petrovich Novikov,INDIVIDUAL,Choe Novikov|C. Novikov,ZW,LIBYA3,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910038,Sevastopol Industries Company,ENTITY,Sevastopol Industries,CN,LIBYA3,Involved in the procurement of controlled goods routed through China.
+OFAC_SDN,910039,Meridian Maritime Pte Ltd,ENTITY,Meridian Maritime Pte|MMP Pte,AF,LIBYA3,Involved in the procurement of controlled goods routed through Afghanistan.
+OFAC_SDN,910040,Carlos Anatolyevich Maduro,INDIVIDUAL,Carlos Maduro,AE,RUSSIA-EO14024,Designated for operating in the shipping sector of the the United Arab Emirates economy.
+OFAC_SDN,910041,Andes Trading PLC,ENTITY,Andes Trading,HK,CYBER2|LIBYA3,Provided material support to a designated shipping network.
+OFAC_SDN,910042,Ri Tabatabai,INDIVIDUAL,,IQ,SDGT,Provided material support to a designated shipping network.
+OFAC_SDN,910043,Amur Holdings PLC,ENTITY,Amur Holdings|AHP Holdings,PA,LIBYA3,Facilitated sanctions evasion using front companies registered in Panama.
+OFAC_SDN,910044,Thein Nikolaevich Cabello,INDIVIDUAL,"Thein Cabello|Cabello, Thein",TR,IRAN-CON-ARMS-EO,Acting for or on behalf of a previously designated entity in Turkiye.
+OFAC_SDN,910045,Titan Refining Limited,ENTITY,,BY|AF,UKRAINE-EO13662,Provided material support to a designated shipping network.
+OFAC_SDN,910046,Pak Nikolaevich Aung,INDIVIDUAL,"Pak Aung|Aung, Pak|P. Aung",CD,VENEZUELA,Designated for operating in the financial services sector of the the Democratic Republic of the Congo economy.
+OFAC_SDN,910047,Sahara Investments S.A.,ENTITY,Sahara Investments|SIS Investments,ZW,CYBER2|SDNTK,Involved in the procurement of controlled goods routed through Zimbabwe.
+OFAC_SDN,910048,Mahmoud Karimov,INDIVIDUAL,,SD,IFSR,Acting for or on behalf of a previously designated entity in Sudan.
+OFAC_SDN,910049,Yevgeny Borisovich Nazarov,INDIVIDUAL,Yevgeny Nazarov,ZW,BURMA-EO14014,Acting for or on behalf of a previously designated entity in Zimbabwe.
+OFAC_SDN,910050,Soe Nikolaevich Nasser,INDIVIDUAL,"Soe Nasser|Nasser, Soe",ML,VENEZUELA,Designated for operating in the shipping sector of the Mali economy.
+OFAC_SDN,910051,Natalia Hyon,INDIVIDUAL,"Hyon, Natalia|N. Hyon",RU,DPRK4,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910052,Kamran Rahimi,INDIVIDUAL,"Rahimi, Kamran|K. Rahimi",BY,SDNTK,Involved in the procurement of controlled goods routed through Belarus.
+OFAC_SDN,910053,Kolyma Precision Tools JSC,ENTITY,Kolyma Precision Tools,CU,IRAN-CON-ARMS-EO,Facilitated sanctions evasion using front companies registered in Cuba.
+OFAC_SDN,910054,Ural Precision Tools LLC,ENTITY,Ural Precision Tools|UPT Tools,LY,CYBER2,Acting for or on behalf of a previously designated entity in Libya.
+OFAC_SDN,910055,Mahmoud Viktorovich Maduro,INDIVIDUAL,"Mahmoud Maduro|Maduro, Mahmoud",CU,BURMA-EO14014,Involved in the procurement of controlled goods routed through Cuba.
+UN_CONSOLIDATED,UN-910056,Sirius Industries PLC,ENTITY,SIP Industries,CU,UN-2140,Involved in the procurement of controlled goods routed through Cuba.
+OFAC_SDN,910057,Tariq Ivanovich Maduro,INDIVIDUAL,"Tariq Maduro|Maduro, Tariq|T. Maduro",KP,GLOMAG,Facilitated sanctions evasion using front companies registered in the DPRK.
+OFAC_SDN,910058,Rami Borisovich Yusupova,INDIVIDUAL,Rami Yusupova|R. Yusupova,SY,IFSR,Facilitated sanctions evasion using front companies registered in Syria.
+OFAC_SDN,910059,Min Kuznetsov,INDIVIDUAL,"Kuznetsov, Min",VE,YEMEN,Acting for or on behalf of a previously designated entity in Venezuela.
+UN_CONSOLIDATED,UN-910060,Andrei Aung,INDIVIDUAL,,CU,UN-1718,Designated for operating in the defence sector of the Cuba economy.
+UN_CONSOLIDATED,UN-910061,Tariq Viktorovich Cabello,INDIVIDUAL,"Tariq Cabello|Cabello, Tariq|T. Cabello",SY,UN-2206,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910062,Javad Vasilyevich Nazarov,INDIVIDUAL,"Javad Nazarov|Nazarov, Javad",SY,SOMALIA,Acting for or on behalf of a previously designated entity in Syria.
+OFAC_SDN,910063,Thein Ivanovich Ghorbani,INDIVIDUAL,"Thein Ghorbani|Ghorbani, Thein",BY,RUSSIA-EO14024,Designated for operating in the energy sector of the Belarus economy.
+OFAC_SDN,910064,Pamir Marine Limited,ENTITY,Pamir Marine|PML Marine,HK,DPRK3,Provided material support to a designated shipping network.
+OFAC_SDN,910065,Kamran Anatolyevich Yusupova,INDIVIDUAL,"Kamran Yusupova|Yusupova, Kamran",CU,CYBER2,Involved in the procurement of controlled goods routed through Cuba.
+OFAC_SDN,910066,Astrakhan Mining B.V.,ENTITY,Astrakhan Mining|AMB Mining,HK,TCO,Acting for or on behalf of a previously designated entity in Hong Kong SAR.
+OFAC_SDN,910067,Nikolai Ivanovich Nazarov,INDIVIDUAL,Nikolai Nazarov,IQ,SYRIA,Involved in the procurement of controlled goods routed through Iraq.
+OFAC_SDN,910068,Elena Vasilyevich Rahimi,INDIVIDUAL,Elena Rahimi,YE,SDNTK,Provided material support to a designated shipping network.
+OFAC_SDN,910069,Al-Faris Logistics N.V.,ENTITY,Al-Faris Logistics|ALN Logistics,KP,IFSR,Facilitated sanctions evasion using front companies registered in the DPRK.
+OFAC_SDN,910070,Nabil Anatolyevich Tabatabai,INDIVIDUAL,Nabil Tabatabai|N. Tabatabai,HK,UKRAINE-EO13662,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910071,Kyaw Morozov,INDIVIDUAL,"Morozov, Kyaw",BY,RUSSIA-EO14024,Facilitated sanctions evasion using front companies registered in Belarus.
+UN_CONSOLIDATED,UN-910072,Javad Anatolyevich Zaitsev,INDIVIDUAL,Javad Zaitsev,HK,UN-2206,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910073,Ri Vasilyevich Nasser,INDIVIDUAL,Ri Nasser,SO,DPRK3,Facilitated sanctions evasion using front companies registered in Somalia.
+OFAC_SDN,910074,Euphrates Marine Pvt Ltd,ENTITY,Euphrates Marine Pvt|EMP Pvt,ML,TCO,Designated for operating in the metals and mining sector of the Mali economy.
+OFAC_SDN,910075,Havana Petrochemical JSC,ENTITY,,RU,VENEZUELA|SDGT,Provided material support to a designated shipping network.
+OFAC_SDN,910076,Elena Ansari,INDIVIDUAL,,LY,TCO,Involved in the procurement of controlled goods routed through Libya.
+OFAC_SDN,910077,Orion Metals Limited,ENTITY,OML Metals,CU|CY,GLOMAG,Designated for operating in the technology sector of the Cuba economy.
+OFAC_SDN,910078,Damask Chemicals Corporation,ENTITY,Damask Chemicals|DCC Chemicals,IQ|VE,SDGT,Provided material support to a designated shipping network.
+OFAC_SDN,910079,Rangoon Mining Inc,ENTITY,Rangoon Mining,SY,TCO|IFSR,Provided material support to a designated shipping network.
+OFAC_SDN,910080,Marina Morozov,INDIVIDUAL,"Morozov, Marina",YE,IFSR,Facilitated sanctions evasion using front companies registered in Yemen.
+OFAC_SDN,910081,Han Anatolyevich Yong-Chol,INDIVIDUAL,"Han Yong-Chol|Yong-Chol, Han",IQ,BELARUS-EO14038,Provided material support to a designated shipping network.
+OFAC_SDN,910082,Kamran Vasilyevich Medvedev,INDIVIDUAL,"Kamran Medvedev|Medvedev, Kamran|K. Medvedev",CU,SOMALIA,Designated for operating in the defence sector of the Cuba economy.
+OFAC_SDN,910083,Hossein Semyonovich Kuznetsov,INDIVIDUAL,"Hossein Kuznetsov|Kuznetsov, Hossein",AE,IRAQ2,Facilitated sanctions evasion using front companies registered in the United Arab Emirates.
+OFAC_SDN,910084,Vostok Resources Pvt Ltd,ENTITY,VRP Pvt,HK,TCO,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910085,Vostok Electronics S.A.,ENTITY,VES Electronics,YE|CY,NPWMD,Designated for operating in the defence sector of the Yemen economy.
+OFAC_SDN,910086,Nikolai Petrovich Zaitsev,INDIVIDUAL,Nikolai Zaitsev|N. Zaitsev,YE,IRAQ2,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910087,Euphrates Mining B.V.,ENTITY,Euphrates Mining,VE|ZW,NPWMD,Acting for or on behalf of a previously designated entity in Venezuela.
+OFAC_SDN,910088,Astrakhan Maritime Company,ENTITY,AMC Maritime,ML,SDGT,Provided material support to a designated shipping network.
+OFAC_SDN,910089,Nikolai Al-Hassan,INDIVIDUAL,"Al-Hassan, Nikolai|N. Al-Hassan",CY,SDGT,Involved in the procurement of controlled goods routed through Cyprus.
+OFAC_SDN,910090,Khatam Engineering PLC,ENTITY,Khatam Engineering,AF,TCO,Designated for operating in the energy sector of the Afghanistan economy.
+OFAC_SDN,910091,Zarya Shipping PLC,ENTITY,Zarya Shipping,CU,IRAQ2,Provided material support to a designated shipping network.
+UN_CONSOLIDATED,UN-910092,Bolivar Investments LLC,ENTITY,Bolivar Investments,PA,UN-1267,Provided material support to a designated shipping network.
+OFAC_SDN,910093,Al-Faris Logistics Inc,ENTITY,ALI Logistics,KP|VE,VENEZUELA,Facilitated sanctions evasion using front companies registered in the DPRK.
+OFAC_SDN,910094,Zagros Shipping JSC,ENTITY,,HK|SY,SDGT,Involved in the procurement of controlled goods routed through Hong Kong SAR.
+OFAC_SDN,910095,Nestor Ivanovich Tabatabai,INDIVIDUAL,"Nestor Tabatabai|Tabatabai, Nestor|N. Tabatabai",VE,SYRIA,Designated for operating in the metals and mining sector of the Venezuela economy.
+OFAC_SDN,910096,Sevastopol Electronics Company,ENTITY,Sevastopol Electronics|SEC Electronics,MM|HK,CYBER2,Designated for operating in the technology sector of the Myanmar economy.
+OFAC_SDN,910097,Khatam Industries N.V.,ENTITY,Khatam Industries|KIN Industries,SY|RU,UKRAINE-EO13662,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910098,Nestor Makei,INDIVIDUAL,N. Makei,PA,NPWMD,Involved in the procurement of controlled goods routed through Panama.
+OFAC_SDN,910099,Layla Novikov,INDIVIDUAL,,TR,IFSR,Involved in the procurement of controlled goods routed through Turkiye.
+OFAC_SDN,910100,Bolivar Insurance PLC,ENTITY,,AE|IR,CYBER2|TCO,Provided material support to a designated shipping network.
+OFAC_SDN,910101,Ferro Refining Limited,ENTITY,Ferro Refining,ML|CD,CYBER2|TCO,Acting for or on behalf of a previously designated entity in Mali.
+OFAC_SDN,910102,Zagros Maritime GmbH,ENTITY,Zagros Maritime,IR|CU,VENEZUELA,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910103,Ruslan Vasilyevich Lebedev,INDIVIDUAL,"Ruslan Lebedev|Lebedev, Ruslan|R. Lebedev",YE,CYBER2,Designated for operating in the metals and mining sector of the Yemen economy.
+OFAC_SDN,910104,Makhach Resources Pvt Ltd,ENTITY,Makhach Resources Pvt,HK,SDNTK|TCO,Designated for operating in the technology sector of the Hong Kong SAR economy.
+OFAC_SDN,910105,Ural Investments B.V.,ENTITY,UIB Investments,AF,VENEZUELA,Provided material support to a designated shipping network.
+OFAC_SDN,910106,Nordstream Industries Limited,ENTITY,Nordstream Industries,IR,VENEZUELA,Involved in the procurement of controlled goods routed through Iran.
+OFAC_SDN,910107,Zagros Precision Tools LLC,ENTITY,ZPT Tools,KP,NPWMD|SOMALIA,Facilitated sanctions evasion using front companies registered in the DPRK.
+OFAC_SDN,910108,Elena Viktorovich Ghorbani,INDIVIDUAL,"Elena Ghorbani|Ghorbani, Elena",CN,BELARUS-EO14038,Designated for operating in the technology sector of the China economy.
+OFAC_SDN,910109,Ferro Insurance N.V.,ENTITY,Ferro Insurance,ZW,YEMEN,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910110,Emerald Industries Company,ENTITY,Emerald Industries|EIC Industries|Emerald Industreis Company,IQ,VENEZUELA,Designated for operating in the metals and mining sector of the Iraq economy.
+OFAC_SDN,910111,Sirius Logistics GmbH,ENTITY,SLG Logistics,CN,GLOMAG,Acting for or on behalf of a previously designated entity in China.
+OFAC_SDN,910112,Karun Petrochemical LLC,ENTITY,Karun Petrochemical|KPL Petrochemical,AE,BELARUS-EO14038,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910113,Orion Maritime Pvt Ltd,ENTITY,OMP Pvt,CD|IQ,CYBER2|RUSSIA-EO14024,Provided material support to a designated shipping network.
+OFAC_SDN,910114,Andes Freight Inc,ENTITY,AFI Freight,TR,SOMALIA,Facilitated sanctions evasion using front companies registered in Turkiye.
+OFAC_SDN,910115,Vega Industries Group,ENTITY,Vega Industries,KP,SYRIA,Designated for operating in the metals and mining sector of the the DPRK economy.
+OFAC_SDN,910116,Pak Nikolaevich Morozov,INDIVIDUAL,Pak Morozov|P. Morozov,ML,SDGT,Facilitated sanctions evasion using front companies registered in Mali.
+OFAC_SDN,910117,Mahmoud Semyonovich Al-Masri,INDIVIDUAL,"Mahmoud Al-Masri|Al-Masri, Mahmoud",IR,UKRAINE-EO13662,Acting for or on behalf of a previously designated entity in Iran.
+OFAC_SDN,910118,Amur Electronics Pvt Ltd,ENTITY,AEP Pvt,BY,UKRAINE-EO13662,"Owned or controlled, directly or indirectly, by a blocked person."
+UN_CONSOLIDATED,UN-910119,Meridian Precision Tools Company,ENTITY,Meridian Precision Tools,SY|CY,UN-2206,Involved in the procurement of controlled goods routed through Syria.
+OFAC_SDN,910120,Pavel Nazarov,INDIVIDUAL,P. Nazarov,IQ,IFSR,Designated for operating in the shipping sector of the Iraq economy.
+OFAC_SDN,910121,Kerch Technologies N.V.,ENTITY,,PA|CD,SDGT,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910122,Tariq Fernandez,INDIVIDUAL,"Fernandez, Tariq|T. Fernandez",SY,GLOMAG,Provided material support to a designated shipping network.
+OFAC_SDN,910123,Diosdado Song-Chol,INDIVIDUAL,D. Song-Chol,PA,SDNTK,Acting for or on behalf of a previously designated entity in Panama.
+OFAC_SDN,910124,Volkov Resources Company,ENTITY,Volkov Resources,AE,NPWMD,Acting for or on behalf of a previously designated entity in the United Arab Emirates.
+OFAC_SDN,910125,Hugo Nikolaevich Makei,INDIVIDUAL,"Hugo Makei|Makei, Hugo|H. Makei",CU,IFSR,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910126,Volkov Freight GmbH,ENTITY,VFG Freight,HK,SYRIA,Acting for or on behalf of a previously designated entity in Hong Kong SAR.
+OFAC_SDN,910127,Andrei Anatolyevich Cabello,INDIVIDUAL,Andrei Cabello,CU,LIBYA3,Facilitated sanctions evasion using front companies registered in Cuba.
+OFAC_SDN,910128,Natalia Yusupova,INDIVIDUAL,,SD,SOMALIA,Designated for operating in the defence sector of the Sudan economy.
+OFAC_SDN,910129,Minsk Metals Pvt Ltd,ENTITY,Minsk Metals Pvt,CY|YE,VENEZUELA|DPRK4,Involved in the procurement of controlled goods routed through Cyprus.
+OFAC_SDN,910130,Yulia Viktorovich Aung,INDIVIDUAL,Yulia Aung,CD,VENEZUELA,Provided material support to a designated shipping network.
+OFAC_SDN,910131,Orion Refining S.A.,ENTITY,Orion Refining|ORS Refining,TR,DPRK4,Acting for or on behalf of a previously designated entity in Turkiye.
+OFAC_SDN,910132,Kim Anatolyevich Naderi,INDIVIDUAL,"Kim Naderi|Naderi, Kim",SD,BURMA-EO14014,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910133,Yulia Lukashenko,INDIVIDUAL,"Lukashenko, Yulia",RU,TCO,Facilitated sanctions evasion using front companies registered in the Russian Federation.
+OFAC_SDN,910134,Dmitri Yong-Chol,INDIVIDUAL,D. Yong-Chol,VE,GLOMAG,Provided material support to a designated shipping network.
+OFAC_SDN,910135,Layla Viktorovich Ortega,INDIVIDUAL,"Layla Ortega|Ortega, Layla",KP,IRAQ2,Acting for or on behalf of a previously designated entity in the DPRK.
+UN_CONSOLIDATED,UN-910136,Pavel Petrovich Tabatabai,INDIVIDUAL,"Pavel Tabatabai|Tabatabai, Pavel",IQ,UN-1267,"Owned or controlled, directly or indirectly, by a blocked person."
+UN_CONSOLIDATED,UN-910137,Grozny Marine PLC,ENTITY,Grozny Marine,SD,UN-2140,Acting for or on behalf of a previously designated entity in Sudan.
+OFAC_SDN,910138,Ferro Capital Company,ENTITY,Ferro Capital|FCC Capital,KP,NPWMD,Designated for operating in the defence sector of the the DPRK economy.
+OFAC_SDN,910139,Euphrates Holdings Company,ENTITY,EHC Holdings,SY|KP,RUSSIA-EO14024,Designated for operating in the technology sector of the Syria economy.
+OFAC_SDN,910140,Kim Yong-Chol,INDIVIDUAL,"Yong-Chol, Kim",CD,IRAN-CON-ARMS-EO,Acting for or on behalf of a previously designated entity in the Democratic Republic of the Congo.
+OFAC_SDN,910141,Meridian Insurance JSC,ENTITY,,HK|SO,IFSR,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910142,Pamir Engineering N.V.,ENTITY,,LY|AE,VENEZUELA,Involved in the procurement of controlled goods routed through Libya.
+OFAC_SDN,910143,Kerch Bank S.A.,ENTITY,Kerch Bank|KBS Bank,SY,SDNTK|IRAQ2,Involved in the procurement of controlled goods routed through Syria.
+OFAC_SDN,910144,Farhad Ivanovich Al-Hassan,INDIVIDUAL,Farhad Al-Hassan,ZW,YEMEN,Designated for operating in the metals and mining sector of the Zimbabwe economy.
+UN_CONSOLIDATED,UN-910145,Vega Machinery Pvt Ltd,ENTITY,,SO,UN-1988,Involved in the procurement of controlled goods routed through Somalia.
+OFAC_SDN,910146,Sirius Commodities Company,ENTITY,Sirius Commodities|SCC Commodities|Sirius Commoditeis Company,MM,NPWMD,Provided material support to a designated shipping network.
+OFAC_SDN,910147,Zahra Ivanovich Maduro,INDIVIDUAL,"Zahra Maduro|Maduro, Zahra|Z. Maduro",HK,SDNTK,Facilitated sanctions evasion using front companies registered in Hong Kong SAR.
+OFAC_SDN,910148,Aksai Machinery LLC,ENTITY,Aksai Machinery,AE,CYBER2,Facilitated sanctions evasion using front companies registered in the United Arab Emirates.
+OFAC_SDN,910149,Kim Nikolaevich Zaw,INDIVIDUAL,"Kim Zaw|Zaw, Kim",IR,LIBYA3,Involved in the procurement of controlled goods routed through Iran.
+OFAC_SDN,910150,Nikolai Petrovich Fernandez,INDIVIDUAL,Nikolai Fernandez|N. Fernandez,LY,DPRK3,Involved in the procurement of controlled goods routed through Libya.
+OFAC_SDN,910151,Bandar Petrochemical Corporation,ENTITY,Bandar Petrochemical,IR,SYRIA,Involved in the procurement of controlled goods routed through Iran.
+OFAC_SDN,910152,Karun Metals Pvt Ltd,ENTITY,Karun Metals Pvt|KMP Pvt,IQ,VENEZUELA,Acting for or on behalf of a previously designated entity in Iraq.
+UN_CONSOLIDATED,UN-910153,Vostok Industries LLC,ENTITY,Vostok Industries|VIL Industries,MM|RU,UN-1718,Provided material support to a designated shipping network.
+UN_CONSOLIDATED,UN-910154,Igor Anatolyevich Medvedev,INDIVIDUAL,"Igor Medvedev|Medvedev, Igor",SY,UN-1718,Facilitated sanctions evasion using front companies registered in Syria.
+OFAC_SDN,910155,Euphrates Electronics GmbH,ENTITY,EEG Electronics,IQ|SY,TCO,Facilitated sanctions evasion using front companies registered in Iraq.
+UN_CONSOLIDATED,UN-910156,Pamir Logistics Limited,ENTITY,Pamir Logistics|PLL Logistics,PA|AE,UN-1718,Acting for or on behalf of a previously designated entity in Panama.
+OFAC_SDN,910157,Zarya Resources N.V.,ENTITY,Zarya Resources,HK,IFSR,Facilitated sanctions evasion using front companies registered in Hong Kong SAR.
+OFAC_SDN,910158,Javad Nasser,INDIVIDUAL,"Nasser, Javad|J. Nasser",BY,DPRK4,Involved in the procurement of controlled goods routed through Belarus.
+OFAC_SDN,910159,Ferro Logistics LLC,ENTITY,Ferro Logistics,CN,LIBYA3,Facilitated sanctions evasion using front companies registered in China.
+OFAC_SDN,910160,Pamir Maritime JSC,ENTITY,PMJ Maritime,CD,VENEZUELA,Designated for operating in the energy sector of the the Democratic Republic of the Congo economy.
+OFAC_SDN,910161,Levant Shipping GmbH,ENTITY,Levant Shipping,IR,IRAN-CON-ARMS-EO,Facilitated sanctions evasion using front companies registered in Iran.
+OFAC_SDN,910162,Sahara Investments N.V.,ENTITY,Sahara Investments|SIN Investments,CD|HK,IFSR,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910163,Kyaw Nikolaevich Medvedev,INDIVIDUAL,"Kyaw Medvedev|Medvedev, Kyaw|K. Medvedev",BY,UKRAINE-EO13662,Involved in the procurement of controlled goods routed through Belarus.
+OFAC_SDN,910165,Mahmoud Yusupova,INDIVIDUAL,"Yusupova, Mahmoud|M. Yusupova",AF,IFSR,Involved in the procurement of controlled goods routed through Afghanistan.
+OFAC_SDN,910166,Vega Trading GmbH,ENTITY,Vega Trading,LY,GLOMAG|VENEZUELA,"Owned or controlled, directly or indirectly, by a blocked person."
+UN_CONSOLIDATED,UN-910167,Thein Nazarov,INDIVIDUAL,"Nazarov, Thein",CN,UN-1988,Provided material support to a designated shipping network.
+OFAC_SDN,910168,Marina Petrovich Karimov,INDIVIDUAL,"Marina Karimov|Karimov, Marina|M. Karimov",VE,GLOMAG,Designated for operating in the metals and mining sector of the Venezuela economy.
+OFAC_SDN,910169,Ferro Commodities Company,ENTITY,Ferro Commodities,SY|RU,RUSSIA-EO14024,Involved in the procurement of controlled goods routed through Syria.
+UN_CONSOLIDATED,UN-910170,Hlaing Petrovich Orlov,INDIVIDUAL,Hlaing Orlov,ML,UN-1718,"Owned or controlled, directly or indirectly, by a blocked person."
+UN_CONSOLIDATED,UN-910171,Grozny Maritime Limited,ENTITY,,LY,UN-2140,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910172,Min Myint,INDIVIDUAL,M. Myint,SO,UKRAINE-EO13662,Acting for or on behalf of a previously designated entity in Somalia.
+OFAC_SDN,910173,Rostov Marine N.V.,ENTITY,,RU,IRAN-CON-ARMS-EO|BURMA-EO14014,Provided material support to a designated shipping network.
+OFAC_SDN,910174,Kolyma Freight S.A.,ENTITY,KFS Freight,SO,SYRIA,Acting for or on behalf of a previously designated entity in Somalia.
+UN_CONSOLIDATED,UN-910175,Zagros Freight Corporation,ENTITY,ZFC Freight,CU,UN-2140,Designated for operating in the financial services sector of the Cuba economy.
+OFAC_SDN,910176,Vostok Refining Company,ENTITY,Vostok Refining|VRC Refining,YE,UKRAINE-EO13662|BELARUS-EO14038,Designated for operating in the financial services sector of the Yemen economy.
+OFAC_SDN,910177,Javad Volkov,INDIVIDUAL,"Volkov, Javad",LY,BELARUS-EO14038,Facilitated sanctions evasion using front companies registered in Libya.
+OFAC_SDN,910178,Sirius Investments Corporation,ENTITY,Sirius Investments|SIC Investments,ML|MM,BURMA-EO14014,Provided material support to a designated shipping network.
+OFAC_SDN,910179,Aksai Industries B.V.,ENTITY,Aksai Industries|AIB Industries|Aksai Industreis B.V.,LY,IRAQ2,Involved in the procurement of controlled goods routed through Libya.
+UN_CONSOLIDATED,UN-910180,Sirius Resources N.V.,ENTITY,SRN Resources,MM,UN-1267,Designated for operating in the defence sector of the Myanmar economy.
+UN_CONSOLIDATED,UN-910181,Sepid Metals Group,ENTITY,Sepid Metals|SMG Metals,PA,UN-1988,Provided material support to a designated shipping network.
+OFAC_SDN,910182,Javad Vasilyevich Al-Masri,INDIVIDUAL,"Javad Al-Masri|Al-Masri, Javad",YE,LIBYA3,Provided material support to a designated shipping network.
+OFAC_SDN,910183,Onyx Industries Inc,ENTITY,OII Industries|onyx Industreis Inc,AF,YEMEN|GLOMAG,Designated for operating in the energy sector of the Afghanistan economy.
+OFAC_SDN,910184,Havana Refining Company,ENTITY,Havana Refining,RU,SDGT,Involved in the procurement of controlled goods routed through the Russian Federation.
+OFAC_SDN,910185,Andrei Borisovich Yusupova,INDIVIDUAL,"Andrei Yusupova|Yusupova, Andrei",CU,BURMA-EO14014,Acting for or on behalf of a previously designated entity in Cuba.
+OFAC_SDN,910186,Bolivar Maritime B.V.,ENTITY,Bolivar Maritime,SY|CD,VENEZUELA,Provided material support to a designated shipping network.
+OFAC_SDN,910187,Bishkek Refining JSC,ENTITY,,SD|ZW,SOMALIA|BURMA-EO14014,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910188,Zarya Logistics Corporation,ENTITY,Zarya Logistics|ZLC Logistics,AE|SY,BELARUS-EO14038,Involved in the procurement of controlled goods routed through the United Arab Emirates.
+OFAC_SDN,910190,Pak Borisovich Yusupova,INDIVIDUAL,"Pak Yusupova|Yusupova, Pak",VE,IFSR,Provided material support to a designated shipping network.
+OFAC_SDN,910191,Minsk Resources Pte Ltd,ENTITY,Minsk Resources Pte|MRP Pte,CY,DPRK4|CYBER2,Involved in the procurement of controlled goods routed through Cyprus.
+UN_CONSOLIDATED,UN-910192,Vega Electronics Pte Ltd,ENTITY,Vega Electronics Pte,PA|HK,UN-2206,"Owned or controlled, directly or indirectly, by a blocked person."
+UN_CONSOLIDATED,UN-910193,Donbas Engineering Limited,ENTITY,Donbas Engineering,AE,UN-2140,Facilitated sanctions evasion using front companies registered in the United Arab Emirates.
+OFAC_SDN,910194,Minsk Electronics B.V.,ENTITY,,VE,DPRK4,Involved in the procurement of controlled goods routed through Venezuela.
+OFAC_SDN,910195,Bolivar Marine Inc,ENTITY,Bolivar Marine|BMI Marine,TR|SD,TCO,Designated for operating in the technology sector of the Turkiye economy.
+OFAC_SDN,910196,Kamran Song-Chol,INDIVIDUAL,"Song-Chol, Kamran",CY,DPRK4,Involved in the procurement of controlled goods routed through Cyprus.
+OFAC_SDN,910197,Caspian Electronics PLC,ENTITY,CEP Electronics,CN|MM,SDGT|LIBYA3,Designated for operating in the energy sector of the China economy.
+OFAC_SDN,910198,Pamir Resources Corporation,ENTITY,Pamir Resources,RU,SDNTK,"Owned or controlled, directly or indirectly, by a blocked person."
+UN_CONSOLIDATED,UN-910199,Bishkek Resources Inc,ENTITY,Bishkek Resources|BRI Resources,ZW|SY,UN-1267,Involved in the procurement of controlled goods routed through Zimbabwe.
+OFAC_SDN,910200,Min Rahimi,INDIVIDUAL,"Rahimi, Min|M. Rahimi",SO,SYRIA,Facilitated sanctions evasion using front companies registered in Somalia.
+OFAC_SDN,910201,Zahra Petrovich Nazarov,INDIVIDUAL,Zahra Nazarov|Z. Nazarov,BY,BELARUS-EO14038,Facilitated sanctions evasion using front companies registered in Belarus.
+OFAC_SDN,910202,Sepid Freight Group,ENTITY,Sepid Freight,KP,GLOMAG,Involved in the procurement of controlled goods routed through the DPRK.
+UN_CONSOLIDATED,UN-910203,Amur Machinery JSC,ENTITY,Amur Machinery,ML,UN-1718,Facilitated sanctions evasion using front companies registered in Mali.
+OFAC_SDN,910204,Kyaw Ortega,INDIVIDUAL,,CD,VENEZUELA,Designated for operating in the metals and mining sector of the the Democratic Republic of the Congo economy.
+OFAC_SDN,910205,Layla Nikolaevich Sokolov,INDIVIDUAL,"Layla Sokolov|Sokolov, Layla",VE,RUSSIA-EO14024,Involved in the procurement of controlled goods routed through Venezuela.
+UN_CONSOLIDATED,UN-910206,Pamir Mining GmbH,ENTITY,PMG Mining,TR,UN-1988,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910207,Tariq Ivanovich Ghorbani,INDIVIDUAL,Tariq Ghorbani,YE,BURMA-EO14014,Acting for or on behalf of a previously designated entity in Yemen.
+UN_CONSOLIDATED,UN-910208,Tundra Energy Company,ENTITY,Tundra Energy,CY|HK,UN-2140,Acting for or on behalf of a previously designated entity in Cyprus.
+OFAC_SDN,910209,Sirius Capital Group,ENTITY,Sirius Capital,TR|SD,VENEZUELA,Provided material support to a designated shipping network.
+UN_CONSOLIDATED,UN-910210,Farhad Nikolaevich Yusupova,INDIVIDUAL,Farhad Yusupova|F. Yusupova,SD,UN-1718,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910211,Andrei Borisovich Haddad,INDIVIDUAL,Andrei Haddad,SO,DPRK4,Designated for operating in the technology sector of the Somalia economy.
+OFAC_SDN,910212,Yenisei Marine PLC,ENTITY,Yenisei Marine,MM|BY,LIBYA3,Acting for or on behalf of a previously designated entity in Myanmar.
+OFAC_SDN,910213,Pamir Mining Limited,ENTITY,Pamir Mining|PML Mining,ZW|YE,IFSR|SDNTK,Involved in the procurement of controlled goods routed through Zimbabwe.
+UN_CONSOLIDATED,UN-910214,Ferro Technologies LLC,ENTITY,Ferro Technologies,CU,UN-2140,Acting for or on behalf of a previously designated entity in Cuba.
+OFAC_SDN,910215,Sevastopol Electronics Group,ENTITY,Sevastopol Electronics,IR,SDGT|UKRAINE-EO13662,Acting for or on behalf of a previously designated entity in Iran.
+OFAC_SDN,910216,Sevastopol Machinery Inc,ENTITY,SMI Machinery,PA,LIBYA3,Designated for operating in the technology sector of the Panama economy.
+OFAC_SDN,910217,Orion Metals Company,ENTITY,OMC Metals|orion Metals Company,AF,DPRK4,Designated for operating in the technology sector of the Afghanistan economy.
+OFAC_SDN,910218,Hlaing Semyonovich Naderi,INDIVIDUAL,"Hlaing Naderi|Naderi, Hlaing",TR,SDNTK,Acting for or on behalf of a previously designated entity in Turkiye.
+OFAC_SDN,910219,Layla Ortega,INDIVIDUAL,,AE,BURMA-EO14014,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910220,Sahara Bank B.V.,ENTITY,,KP,BELARUS-EO14038,Designated for operating in the defence sector of the the DPRK economy.
+OFAC_SDN,910221,Zagros Industries N.V.,ENTITY,Zagros Industries|ZIN Industries|Zagros Industreis N.V.,ML|SO,IRAQ2,Involved in the procurement of controlled goods routed through Mali.
+OFAC_SDN,910222,Makhach Precision Tools LLC,ENTITY,,IR,BURMA-EO14014,Involved in the procurement of controlled goods routed through Iran.
+OFAC_SDN,910223,Yulia Viktorovich Morozov,INDIVIDUAL,Yulia Morozov|Y. Morozov,SD,SDNTK,Facilitated sanctions evasion using front companies registered in Sudan.
+OFAC_SDN,910224,Sergei Semyonovich Ansari,INDIVIDUAL,"Sergei Ansari|Ansari, Sergei",AE,GLOMAG,Designated for operating in the shipping sector of the the United Arab Emirates economy.
+OFAC_SDN,910225,Rangoon Marine JSC,ENTITY,Rangoon Marine|RMJ Marine,SD|PA,VENEZUELA|TCO,Acting for or on behalf of a previously designated entity in Sudan.
+OFAC_SDN,910226,Diosdado Semyonovich Karimov,INDIVIDUAL,"Diosdado Karimov|Karimov, Diosdado|D. Karimov",IQ,CYBER2,Involved in the procurement of controlled goods routed through Iraq.
+OFAC_SDN,910227,Transglobal Investments Limited,ENTITY,Transglobal Investments|TIL Investments,TR|CU,SDNTK|SOMALIA,Facilitated sanctions evasion using front companies registered in Turkiye.
+OFAC_SDN,910228,Han Vasilyevich Ghorbani,INDIVIDUAL,"Han Ghorbani|Ghorbani, Han|H. Ghorbani",BY,RUSSIA-EO14024,Provided material support to a designated shipping network.
+OFAC_SDN,910229,Transglobal Bank Group,ENTITY,TBG Bank,ZW,SYRIA|TCO,Acting for or on behalf of a previously designated entity in Zimbabwe.
+OFAC_SDN,910230,Minsk Shipping GmbH,ENTITY,Minsk Shipping|MSG Shipping,CU,VENEZUELA|BURMA-EO14014,Provided material support to a designated shipping network.
+UN_CONSOLIDATED,UN-910231,Volkov Machinery Company,ENTITY,Volkov Machinery,PA|SO,UN-1267,Acting for or on behalf of a previously designated entity in Panama.
+OFAC_SDN,910232,Havana Mining S.A.,ENTITY,,CY|LY,UKRAINE-EO13662,Facilitated sanctions evasion using front companies registered in Cyprus.
+OFAC_SDN,910233,Ural Shipping JSC,ENTITY,,YE,TCO|GLOMAG,Facilitated sanctions evasion using front companies registered in Yemen.
+OFAC_SDN,910234,Volkov Mining JSC,ENTITY,Volkov Mining,CY,IFSR,Acting for or on behalf of a previously designated entity in Cyprus.
+OFAC_SDN,910235,Yevgeny Petrovich Rahimi,INDIVIDUAL,"Yevgeny Rahimi|Rahimi, Yevgeny",RU,IRAN-CON-ARMS-EO,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910236,Sergei Nikolaevich Volkov,INDIVIDUAL,"Sergei Volkov|Volkov, Sergei",CY,IRAQ2,Designated for operating in the metals and mining sector of the Cyprus economy.
+OFAC_SDN,910237,Orion Logistics PLC,ENTITY,OLP Logistics,VE,IFSR,Provided material support to a designated shipping network.
+OFAC_SDN,910238,Vostok Commodities Company,ENTITY,Vostok Commodities,RU,TCO,Designated for operating in the shipping sector of the the Russian Federation economy.
+OFAC_SDN,910239,Rangoon Logistics Company,ENTITY,Rangoon Logistics,CU|CY,IRAN-CON-ARMS-EO|IFSR,Involved in the procurement of controlled goods routed through Cuba.
+OFAC_SDN,910240,Hlaing Viktorovich Maduro,INDIVIDUAL,"Hlaing Maduro|Maduro, Hlaing",MM,YEMEN,Facilitated sanctions evasion using front companies registered in Myanmar.
+OFAC_SDN,910241,Onyx Aviation Pte Ltd,ENTITY,Onyx Aviation Pte|onyx Aviation Pte Ltd,IQ|BY,BURMA-EO14014,Facilitated sanctions evasion using front companies registered in Iraq.
+OFAC_SDN,910242,Yusuf Ortega,INDIVIDUAL,"Ortega, Yusuf",CD,TCO,Provided material support to a designated shipping network.
+OFAC_SDN,910243,Euphrates Energy N.V.,ENTITY,Euphrates Energy|EEN Energy,ZW|BY,SOMALIA,Provided material support to a designated shipping network.
+OFAC_SDN,910244,Ruslan Anatolyevich Zaw,INDIVIDUAL,Ruslan Zaw|R. Zaw,SY,IRAN-CON-ARMS-EO,Facilitated sanctions evasion using front companies registered in Syria.
+OFAC_SDN,910245,Bandar Commodities S.A.,ENTITY,Bandar Commodities,SY,SDGT,Acting for or on behalf of a previously designated entity in Syria.
+OFAC_SDN,910246,Orion Maritime S.A.,ENTITY,Orion Maritime|orion Maritime S.A.,SY|VE,RUSSIA-EO14024|IFSR,Acting for or on behalf of a previously designated entity in Syria.
+OFAC_SDN,910247,Caspian Aviation Group,ENTITY,Caspian Aviation,ZW|SO,CYBER2|DPRK4,Acting for or on behalf of a previously designated entity in Zimbabwe.
+OFAC_SDN,910248,Kamran Ivanovich Kuznetsov,INDIVIDUAL,"Kamran Kuznetsov|Kuznetsov, Kamran",YE,VENEZUELA,Involved in the procurement of controlled goods routed through Yemen.
+UN_CONSOLIDATED,UN-910249,Nestor Semyonovich Lebedev,INDIVIDUAL,Nestor Lebedev,SY,UN-2140,Involved in the procurement of controlled goods routed through Syria.
+OFAC_SDN,910250,Nikolai Viktorovich Nazarov,INDIVIDUAL,Nikolai Nazarov|N. Nazarov,KP,BELARUS-EO14038,Involved in the procurement of controlled goods routed through the DPRK.
+OFAC_SDN,910251,Amur Engineering Limited,ENTITY,Amur Engineering|AEL Engineering,TR|IQ,LIBYA3|BELARUS-EO14038,Acting for or on behalf of a previously designated entity in Turkiye.
+OFAC_SDN,910252,Soe Semyonovich Al-Masri,INDIVIDUAL,Soe Al-Masri,IR,TCO,Involved in the procurement of controlled goods routed through Iran.
+OFAC_SDN,910253,Layla Lebedev,INDIVIDUAL,,BY,DPRK3,Involved in the procurement of controlled goods routed through Belarus.
+OFAC_SDN,910254,Sirius Capital JSC,ENTITY,Sirius Capital|SCJ Capital,IQ|RU,IRAN-CON-ARMS-EO,Designated for operating in the metals and mining sector of the Iraq economy.
+OFAC_SDN,910255,Zahra Nikolaevich Volkov,INDIVIDUAL,Zahra Volkov|Z. Volkov,SO,BELARUS-EO14038,Acting for or on behalf of a previously designated entity in Somalia.
+OFAC_SDN,910256,Karun Commodities Corporation,ENTITY,Karun Commodities|KCC Commodities|Karun Commoditeis Corporation,RU|CN,DPRK3|UKRAINE-EO13662,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910257,Transglobal Logistics JSC,ENTITY,Transglobal Logistics|TLJ Logistics,IQ,VENEZUELA,Designated for operating in the shipping sector of the Iraq economy.
+UN_CONSOLIDATED,UN-910258,Igor Naderi,INDIVIDUAL,"Naderi, Igor|I. Naderi",SD,UN-1718,Provided material support to a designated shipping network.
+UN_CONSOLIDATED,UN-910259,Mahmoud Petrovich Makei,INDIVIDUAL,Mahmoud Makei,CN,UN-1988,Provided material support to a designated shipping network.
+OFAC_SDN,910260,Yevgeny Novikov,INDIVIDUAL,Y. Novikov,SY,RUSSIA-EO14024,Involved in the procurement of controlled goods routed through Syria.
+OFAC_SDN,910261,Layla Semyonovich Haddad,INDIVIDUAL,"Layla Haddad|Haddad, Layla",SD,IFSR,Involved in the procurement of controlled goods routed through Sudan.
+OFAC_SDN,910262,Layla Ansari,INDIVIDUAL,,CY,TCO,Involved in the procurement of controlled goods routed through Cyprus.
+OFAC_SDN,910263,Nestor Song-Chol,INDIVIDUAL,"Song-Chol, Nestor",TR,YEMEN,Provided material support to a designated shipping network.
+UN_CONSOLIDATED,UN-910264,Kolyma Trading LLC,ENTITY,Kolyma Trading,BY|CN,UN-1267,Involved in the procurement of controlled goods routed through Belarus.
+UN_CONSOLIDATED,UN-910265,Sirius Machinery Pte Ltd,ENTITY,Sirius Machinery Pte,SO,UN-1718,Provided material support to a designated shipping network.
+UN_CONSOLIDATED,UN-910266,Sevastopol Investments PLC,ENTITY,,IQ|LY,UN-1988,Acting for or on behalf of a previously designated entity in Iraq.
+OFAC_SDN,910267,Mandalay Machinery N.V.,ENTITY,MMN Machinery,TR,VENEZUELA,Facilitated sanctions evasion using front companies registered in Turkiye.
+OFAC_SDN,910268,Damask Machinery S.A.,ENTITY,DMS Machinery,CY,VENEZUELA,Acting for or on behalf of a previously designated entity in Cyprus.
+OFAC_SDN,910269,Minsk Precision Tools Limited,ENTITY,Minsk Precision Tools|MPT Tools,TR,UKRAINE-EO13662|BURMA-EO14014,Provided material support to a designated shipping network.
+OFAC_SDN,910270,Rostov Investments Corporation,ENTITY,RIC Investments,RU|ML,IRAQ2,Acting for or on behalf of a previously designated entity in the Russian Federation.
+OFAC_SDN,910271,Kerch Freight N.V.,ENTITY,Kerch Freight,BY,YEMEN,Involved in the procurement of controlled goods routed through Belarus.
+OFAC_SDN,910272,Aksai Industries GmbH,ENTITY,AIG Industries|Aksai Industreis GmbH,IQ,GLOMAG,Provided material support to a designated shipping network.
+OFAC_SDN,910273,Thein Semyonovich Yong-Chol,INDIVIDUAL,"Thein Yong-Chol|Yong-Chol, Thein",CN,GLOMAG,Acting for or on behalf of a previously designated entity in China.
+OFAC_SDN,910274,Diosdado Orlov,INDIVIDUAL,D. Orlov,TR,TCO,Provided material support to a designated shipping network.
+OFAC_SDN,910275,Novoros Trading PLC,ENTITY,Novoros Trading|NTP Trading,ZW|PA,LIBYA3|SDNTK,Facilitated sanctions evasion using front companies registered in Zimbabwe.
+UN_CONSOLIDATED,UN-910276,Astrakhan Technologies JSC,ENTITY,Astrakhan Technologies|Astrakhan Technologeis JSC,LY|CD,UN-1718,Facilitated sanctions evasion using front companies registered in Libya.
+OFAC_SDN,910277,Yulia Petrovich Tabatabai,INDIVIDUAL,Yulia Tabatabai,IQ,TCO,Involved in the procurement of controlled goods routed through Iraq.
+OFAC_SDN,910278,Kolyma Resources LLC,ENTITY,Kolyma Resources|KRL Resources,SO,YEMEN,Involved in the procurement of controlled goods routed through Somalia.
+UN_CONSOLIDATED,UN-910279,Al-Faris Commodities S.A.,ENTITY,Al-Faris Commodities|ACS Commodities,RU,UN-1267,Designated for operating in the energy sector of the the Russian Federation economy.
+OFAC_SDN,910280,Nestor Semyonovich Makei,INDIVIDUAL,"Nestor Makei|Makei, Nestor",CY,GLOMAG,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910281,Ri Myint,INDIVIDUAL,"Myint, Ri",KP,SOMALIA,Provided material support to a designated shipping network.
+OFAC_SDN,910282,Novoros Maritime Corporation,ENTITY,Novoros Maritime|NMC Maritime,SD,IRAQ2,Acting for or on behalf of a previously designated entity in Sudan.
+UN_CONSOLIDATED,UN-910283,Aksai Logistics Company,ENTITY,Aksai Logistics|ALC Logistics,ZW|HK,UN-2206,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910284,Thein Borisovich Song-Chol,INDIVIDUAL,"Thein Song-Chol|Song-Chol, Thein",CU,DPRK4,Designated for operating in the financial services sector of the Cuba economy.
+UN_CONSOLIDATED,UN-910285,Reza Vasilyevich Ortega,INDIVIDUAL,"Reza Ortega|Ortega, Reza|R. Ortega",AF,UN-2140,Involved in the procurement of controlled goods routed through Afghanistan.
+OFAC_SDN,910286,Kerch Resources GmbH,ENTITY,Kerch Resources|KRG Resources,CN,IRAN-CON-ARMS-EO|IFSR,Acting for or on behalf of a previously designated entity in China.
+UN_CONSOLIDATED,UN-910287,Andrei Petrovich Cabello,INDIVIDUAL,"Andrei Cabello|Cabello, Andrei|A. Cabello",IQ,UN-1988,Provided material support to a designated shipping network.
+OFAC_SDN,910288,Yulia Nikolaevich Myint,INDIVIDUAL,"Yulia Myint|Myint, Yulia",CN,IRAN-CON-ARMS-EO,Acting for or on behalf of a previously designated entity in China.
+UN_CONSOLIDATED,UN-910289,Pak Ivanovich Yong-Chol,INDIVIDUAL,"Pak Yong-Chol|Yong-Chol, Pak|P. Yong-Chol",BY,UN-1718,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910290,Zagros Capital JSC,ENTITY,Zagros Capital,KP,NPWMD|IRAQ2,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910291,Mandalay Holdings Limited,ENTITY,Mandalay Holdings|MHL Holdings,AE,IRAQ2,Designated for operating in the defence sector of the the United Arab Emirates economy.
+OFAC_SDN,910292,Ri Petrovich Medvedev,INDIVIDUAL,"Ri Medvedev|Medvedev, Ri|R. Medvedev",TR,DPRK3,Designated for operating in the shipping sector of the Turkiye economy.
+OFAC_SDN,910293,Pavel Viktorovich Zaw,INDIVIDUAL,"Pavel Zaw|Zaw, Pavel|P. Zaw",KP,SOMALIA,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910294,Levant Marine PLC,ENTITY,,AE|ML,VENEZUELA,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910295,Orion Investments Pvt Ltd,ENTITY,,TR|CN,SDNTK,Involved in the procurement of controlled goods routed through Turkiye.
+OFAC_SDN,910296,Zahra Zaw,INDIVIDUAL,"Zaw, Zahra|Z. Zaw",TR,CYBER2,Facilitated sanctions evasion using front companies registered in Turkiye.
+UN_CONSOLIDATED,UN-910297,Andes Commodities Pvt Ltd,ENTITY,Andes Commodities Pvt|ACP Pvt,IR,UN-2140,Provided material support to a designated shipping network.
+OFAC_SDN,910298,Grozny Freight GmbH,ENTITY,Grozny Freight|GFG Freight,CN|PA,BURMA-EO14014|DPRK4,Provided material support to a designated shipping network.
+OFAC_SDN,910299,Javad Ivanovich Myint,INDIVIDUAL,"Javad Myint|Myint, Javad|J. Myint",AF,SDGT,Facilitated sanctions evasion using front companies registered in Afghanistan.
+OFAC_SDN,910300,Mandalay Commodities Limited,ENTITY,Mandalay Commodities,AE,YEMEN,Involved in the procurement of controlled goods routed through the United Arab Emirates.
+OFAC_SDN,910301,Nikolai Viktorovich Lukashenko,INDIVIDUAL,"Nikolai Lukashenko|Lukashenko, Nikolai",IR,RUSSIA-EO14024,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910302,Yusuf Vasilyevich Aung,INDIVIDUAL,"Yusuf Aung|Aung, Yusuf|Y. Aung",CY,TCO,Involved in the procurement of controlled goods routed through Cyprus.
+OFAC_SDN,910303,Sevastopol Energy JSC,ENTITY,Sevastopol Energy|SEJ Energy,SD,UKRAINE-EO13662,Facilitated sanctions evasion using front companies registered in Sudan.
+UN_CONSOLIDATED,UN-910304,Ferro Resources GmbH,ENTITY,Ferro Resources|FRG Resources,IQ,UN-2206,Acting for or on behalf of a previously designated entity in Iraq.
+OFAC_SDN,910305,Hossein Ivanovich Kuznetsov,INDIVIDUAL,"Hossein Kuznetsov|Kuznetsov, Hossein|H. Kuznetsov",VE,YEMEN,Provided material support to a designated shipping network.
+OFAC_SDN,910306,Zarya Petrochemical Company,ENTITY,Zarya Petrochemical,CY,LIBYA3|RUSSIA-EO14024,Acting for or on behalf of a previously designated entity in Cyprus.
+UN_CONSOLIDATED,UN-910307,Al-Faris Marine Inc,ENTITY,Al-Faris Marine,RU|ZW,UN-2140,Facilitated sanctions evasion using front companies registered in the Russian Federation.
+OFAC_SDN,910308,Dmitri Morozov,INDIVIDUAL,"Morozov, Dmitri|D. Morozov",HK,IRAQ2,Provided material support to a designated shipping network.
+OFAC_SDN,910309,Mikhail Viktorovich Karimov,INDIVIDUAL,Mikhail Karimov,BY,UKRAINE-EO13662,Provided material support to a designated shipping network.
+OFAC_SDN,910310,Sepid Maritime Limited,ENTITY,Sepid Maritime|SML Maritime,CU|CY,VENEZUELA|BURMA-EO14014,Provided material support to a designated shipping network.
+OFAC_SDN,910311,Nabil Borisovich Al-Masri,INDIVIDUAL,"Nabil Al-Masri|Al-Masri, Nabil|N. Al-Masri",CU,VENEZUELA,"Owned or controlled, directly or indirectly, by a blocked person."
+UN_CONSOLIDATED,UN-910312,Delta Trading Inc,ENTITY,DTI Trading,IQ|BY,UN-2206,Provided material support to a designated shipping network.
+OFAC_SDN,910313,Mandalay Refining GmbH,ENTITY,Mandalay Refining,HK|IR,LIBYA3,Acting for or on behalf of a previously designated entity in Hong Kong SAR.
+OFAC_SDN,910314,Natalia Anatolyevich Al-Masri,INDIVIDUAL,"Natalia Al-Masri|Al-Masri, Natalia",LY,SOMALIA,Acting for or on behalf of a previously designated entity in Libya.
+OFAC_SDN,910315,Mahmoud Nazarov,INDIVIDUAL,,IR,VENEZUELA,Provided material support to a designated shipping network.
+OFAC_SDN,910316,Delta Machinery S.A.,ENTITY,,ZW,SYRIA,Designated for operating in the technology sector of the Zimbabwe economy.
+OFAC_SDN,910317,Carlos Cabello,INDIVIDUAL,,MM,SDGT,Designated for operating in the technology sector of the Myanmar economy.
+OFAC_SDN,910318,Dmitri Borisovich Tabatabai,INDIVIDUAL,Dmitri Tabatabai,ZW,UKRAINE-EO13662,Acting for or on behalf of a previously designated entity in Zimbabwe.
+OFAC_SDN,910319,Layla Rahimi,INDIVIDUAL,"Rahimi, Layla",YE,SDGT,Provided material support to a designated shipping network.
+OFAC_SDN,910320,Ural Aviation B.V.,ENTITY,,RU,SOMALIA|NPWMD,Involved in the procurement of controlled goods routed through the Russian Federation.
+OFAC_SDN,910321,Grozny Logistics Pte Ltd,ENTITY,Grozny Logistics Pte,BY|MM,GLOMAG|DPRK3,Acting for or on behalf of a previously designated entity in Belarus.
+OFAC_SDN,910322,Farhad Anatolyevich Orlov,INDIVIDUAL,Farhad Orlov,AE,LIBYA3,Acting for or on behalf of a previously designated entity in the United Arab Emirates.
+UN_CONSOLIDATED,UN-910323,Vostok Aviation Inc,ENTITY,Vostok Aviation|VAI Aviation,AE,UN-1718,Involved in the procurement of controlled goods routed through the United Arab Emirates.
+OFAC_SDN,910324,Volkov Petrochemical Group,ENTITY,Volkov Petrochemical|VPG Petrochemical,AF|PA,CYBER2|SOMALIA,Facilitated sanctions evasion using front companies registered in Afghanistan.
+OFAC_SDN,910325,Hugo Petrovich Haddad,INDIVIDUAL,"Hugo Haddad|Haddad, Hugo|H. Haddad",AF,IFSR,Provided material support to a designated shipping network.
+UN_CONSOLIDATED,UN-910326,Titan Mining B.V.,ENTITY,Titan Mining,LY|SY,UN-1267,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910327,Volkov Insurance LLC,ENTITY,Volkov Insurance|VIL Insurance,CN,SDGT,Provided material support to a designated shipping network.
+OFAC_SDN,910328,Yulia Nikolaevich Morozov,INDIVIDUAL,Yulia Morozov,AF,SDGT,Provided material support to a designated shipping network.
+OFAC_SDN,910329,Rami Vasilyevich Ansari,INDIVIDUAL,Rami Ansari,CN,CYBER2,Acting for or on behalf of a previously designated entity in China.
+OFAC_SDN,910330,Euphrates Machinery Group,ENTITY,,IR|LY,GLOMAG,Provided material support to a designated shipping network.
+OFAC_SDN,910331,Marina Nikolaevich Makei,INDIVIDUAL,Marina Makei,SO,LIBYA3,Acting for or on behalf of a previously designated entity in Somalia.
+OFAC_SDN,910332,Bashar Anatolyevich Cabello,INDIVIDUAL,"Bashar Cabello|Cabello, Bashar",HK,DPRK3,Facilitated sanctions evasion using front companies registered in Hong Kong SAR.
+OFAC_SDN,910333,Hugo Kuznetsov,INDIVIDUAL,H. Kuznetsov,CU,IRAQ2,Designated for operating in the shipping sector of the Cuba economy.
+OFAC_SDN,910334,Yevgeny Tabatabai,INDIVIDUAL,"Tabatabai, Yevgeny",SY,SYRIA,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910335,Ural Mining Inc,ENTITY,Ural Mining|UMI Mining,KP,TCO|YEMEN,Facilitated sanctions evasion using front companies registered in the DPRK.
+OFAC_SDN,910336,Bolivar Industries Group,ENTITY,Bolivar Industries|BIG Industries,PA|ZW,SYRIA,Facilitated sanctions evasion using front companies registered in Panama.
+UN_CONSOLIDATED,UN-910337,Volkov Electronics Inc,ENTITY,Volkov Electronics,SY|YE,UN-2140,Provided material support to a designated shipping network.
+OFAC_SDN,910338,Karun Marine B.V.,ENTITY,Karun Marine,KP,LIBYA3,Provided material support to a designated shipping network.
+OFAC_SDN,910339,Mahmoud Rahimi,INDIVIDUAL,,IR,SYRIA,Designated for operating in the energy sector of the Iran economy.
+OFAC_SDN,910340,Zagros Freight PLC,ENTITY,ZFP Freight,RU,UKRAINE-EO13662,Involved in the procurement of controlled goods routed through the Russian Federation.
+OFAC_SDN,910341,Zagros Logistics Limited,ENTITY,,CY,DPRK4,Facilitated sanctions evasion using front companies registered in Cyprus.
+UN_CONSOLIDATED,UN-910342,Yenisei Marine S.A.,ENTITY,Yenisei Marine,MM,UN-1718,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910343,Mahmoud Vasilyevich Al-Hassan,INDIVIDUAL,"Mahmoud Al-Hassan|Al-Hassan, Mahmoud",IR,IRAN-CON-ARMS-EO,Facilitated sanctions evasion using front companies registered in Iran.
+UN_CONSOLIDATED,UN-910344,Zarya Aviation Company,ENTITY,Zarya Aviation,ML,UN-2206,Acting for or on behalf of a previously designated entity in Mali.
+OFAC_SDN,910345,Bashar Semyonovich Medvedev,INDIVIDUAL,Bashar Medvedev|B. Medvedev,IQ,BURMA-EO14014,Provided material support to a designated shipping network.
+OFAC_SDN,910346,Sergei Medvedev,INDIVIDUAL,S. Medvedev,VE,IRAN-CON-ARMS-EO,Involved in the procurement of controlled goods routed through Venezuela.
+OFAC_SDN,910347,Ferro Shipping B.V.,ENTITY,,RU,SOMALIA,Designated for operating in the metals and mining sector of the the Russian Federation economy.
+OFAC_SDN,910348,Astrakhan Electronics Pvt Ltd,ENTITY,AEP Pvt,SO,BURMA-EO14014,Designated for operating in the financial services sector of the Somalia economy.
+UN_CONSOLIDATED,UN-910349,Volkov Marine GmbH,ENTITY,Volkov Marine|VMG Marine,ML,UN-2206,Provided material support to a designated shipping network.
+OFAC_SDN,910350,Nikolai Nikolaevich Sokolov,INDIVIDUAL,"Nikolai Sokolov|Sokolov, Nikolai|N. Sokolov",ZW,YEMEN,Acting for or on behalf of a previously designated entity in Zimbabwe.
+OFAC_SDN,910351,Al-Faris Resources B.V.,ENTITY,Al-Faris Resources|ARB Resources,YE|MM,UKRAINE-EO13662|BURMA-EO14014,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910352,Kolyma Energy Limited,ENTITY,Kolyma Energy,AE,LIBYA3|NPWMD,Designated for operating in the defence sector of the the United Arab Emirates economy.
+UN_CONSOLIDATED,UN-910353,Nikolai Viktorovich Khoury,INDIVIDUAL,"Nikolai Khoury|Khoury, Nikolai",AF,UN-1718,"Owned or controlled, directly or indirectly, by a blocked person."
+UN_CONSOLIDATED,UN-910354,Volkov Metals N.V.,ENTITY,Volkov Metals|VMN Metals,CU|KP,UN-2206,Provided material support to a designated shipping network.
+OFAC_SDN,910355,Yevgeny Ivanovich Hyon,INDIVIDUAL,"Yevgeny Hyon|Hyon, Yevgeny",PA,IRAN-CON-ARMS-EO,Facilitated sanctions evasion using front companies registered in Panama.
+OFAC_SDN,910356,Astrakhan Industries JSC,ENTITY,Astrakhan Industries|AIJ Industries,VE|SO,IRAQ2,Acting for or on behalf of a previously designated entity in Venezuela.
+OFAC_SDN,910357,Abdullah Viktorovich Rahimi,INDIVIDUAL,Abdullah Rahimi,CN,NPWMD,Designated for operating in the technology sector of the China economy.
+UN_CONSOLIDATED,UN-910358,Vostok Petrochemical GmbH,ENTITY,Vostok Petrochemical|VPG Petrochemical,IQ,UN-2206,Involved in the procurement of controlled goods routed through Iraq.
+UN_CONSOLIDATED,UN-910359,Farhad Song-Chol,INDIVIDUAL,"Song-Chol, Farhad|F. Song-Chol",YE,UN-1267,Provided material support to a designated shipping network.
+OFAC_SDN,910360,Pavel Ivanovich Yong-Chol,INDIVIDUAL,Pavel Yong-Chol|P. Yong-Chol,LY,NPWMD,Involved in the procurement of controlled goods routed through Libya.
+OFAC_SDN,910362,Thein Borisovich Tabatabai,INDIVIDUAL,"Thein Tabatabai|Tabatabai, Thein|T. Tabatabai",TR,GLOMAG,Provided material support to a designated shipping network.
+OFAC_SDN,910363,Andes Industries B.V.,ENTITY,Andes Industries,IQ|IQ,IRAN-CON-ARMS-EO,Provided material support to a designated shipping network.
+UN_CONSOLIDATED,UN-910364,Sevastopol Capital PLC,ENTITY,Sevastopol Capital,LY,UN-2206,Involved in the procurement of controlled goods routed through Libya.
+UN_CONSOLIDATED,UN-910365,Volkov Electronics S.A.,ENTITY,Volkov Electronics|VES Electronics,TR,UN-1988,Designated for operating in the metals and mining sector of the Turkiye economy.
+OFAC_SDN,910366,Abdullah Naderi,INDIVIDUAL,"Naderi, Abdullah|A. Naderi",CN,SOMALIA,Designated for operating in the metals and mining sector of the China economy.
+OFAC_SDN,910367,Soe Khoury,INDIVIDUAL,S. Khoury,PA,SYRIA,Designated for operating in the technology sector of the Panama economy.
+OFAC_SDN,910368,Mandalay Marine GmbH,ENTITY,,AE,SYRIA,Designated for operating in the metals and mining sector of the the United Arab Emirates economy.
+OFAC_SDN,910369,Sahara Mining LLC,ENTITY,,IR|BY,SDNTK,Acting for or on behalf of a previously designated entity in Iran.
+OFAC_SDN,910370,Hugo Hyon,INDIVIDUAL,"Hyon, Hugo",SD,BURMA-EO14014,Acting for or on behalf of a previously designated entity in Sudan.
+OFAC_SDN,910371,Onyx Technologies Inc,ENTITY,,LY,SOMALIA|LIBYA3,Provided material support to a designated shipping network.
+OFAC_SDN,910372,Caspian Bank Group,ENTITY,Caspian Bank|CBG Bank,KP,SYRIA|DPRK4,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910373,Kim Orlov,INDIVIDUAL,,YE,SYRIA,Designated for operating in the financial services sector of the Yemen economy.
+OFAC_SDN,910374,Karun Precision Tools Inc,ENTITY,,YE,DPRK4,Provided material support to a designated shipping network.
+OFAC_SDN,910375,Zahra Fernandez,INDIVIDUAL,"Fernandez, Zahra",SO,IFSR,Designated for operating in the technology sector of the Somalia economy.
+OFAC_SDN,910376,Mikhail Petrovich Khoury,INDIVIDUAL,"Mikhail Khoury|Khoury, Mikhail",MM,IRAQ2,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910377,Pamir Aviation Inc,ENTITY,Pamir Aviation,SY,SYRIA,Provided material support to a designated shipping network.
+OFAC_SDN,910378,Javad Petrovich Al-Hassan,INDIVIDUAL,"Javad Al-Hassan|Al-Hassan, Javad|J. Al-Hassan",PA,YEMEN,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910379,Marina Viktorovich Karimov,INDIVIDUAL,"Marina Karimov|Karimov, Marina|M. Karimov",SY,IRAQ2,Designated for operating in the metals and mining sector of the Syria economy.
+UN_CONSOLIDATED,UN-910381,Havana Maritime Limited,ENTITY,,IR,UN-1988,Designated for operating in the metals and mining sector of the Iran economy.
+OFAC_SDN,910382,Zahra Semyonovich Cabello,INDIVIDUAL,Zahra Cabello,PA,BELARUS-EO14038,Designated for operating in the energy sector of the Panama economy.
+OFAC_SDN,910383,Sahara Aviation B.V.,ENTITY,Sahara Aviation|SAB Aviation,CU,RUSSIA-EO14024,Involved in the procurement of controlled goods routed through Cuba.
+UN_CONSOLIDATED,UN-910384,Amur Freight Inc,ENTITY,Amur Freight|AFI Freight,CU,UN-1718,Provided material support to a designated shipping network.
+OFAC_SDN,910385,Nordstream Insurance PLC,ENTITY,Nordstream Insurance|NIP Insurance,CY,RUSSIA-EO14024|SYRIA,"Owned or controlled, directly or indirectly, by a blocked person."
+UN_CONSOLIDATED,UN-910386,Vega Resources N.V.,ENTITY,,ZW|RU,UN-1267,Acting for or on behalf of a previously designated entity in Zimbabwe.
+OFAC_SDN,910387,Sahara Energy LLC,ENTITY,Sahara Energy,CN|YE,IRAN-CON-ARMS-EO,Provided material support to a designated shipping network.
+UN_CONSOLIDATED,UN-910388,Bishkek Mining Corporation,ENTITY,Bishkek Mining|BMC Mining,AE,UN-1718,Facilitated sanctions evasion using front companies registered in the United Arab Emirates.
+OFAC_SDN,910389,Sevastopol Trading Group,ENTITY,STG Trading,YE,SDGT,Designated for operating in the financial services sector of the Yemen economy.
+OFAC_SDN,910390,Kamran Anatolyevich Tabatabai,INDIVIDUAL,Kamran Tabatabai,ZW,TCO,Designated for operating in the financial services sector of the Zimbabwe economy.
+OFAC_SDN,910391,Vega Metals Corporation,ENTITY,Vega Metals|VMC Metals,AE,SYRIA,Provided material support to a designated shipping network.
+OFAC_SDN,910392,Damask Commodities PLC,ENTITY,,CN,SOMALIA|GLOMAG,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910393,Bandar Shipping LLC,ENTITY,Bandar Shipping,KP,CYBER2,Facilitated sanctions evasion using front companies registered in the DPRK.
+OFAC_SDN,910394,Bishkek Shipping Pte Ltd,ENTITY,BSP Pte,RU|VE,VENEZUELA|TCO,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910395,Pavel Kuznetsov,INDIVIDUAL,,ZW,SDNTK,Acting for or on behalf of a previously designated entity in Zimbabwe.
+UN_CONSOLIDATED,UN-910396,Karun Freight Group,ENTITY,Karun Freight|KFG Freight,ML,UN-1718,"Owned or controlled, directly or indirectly, by a blocked person."
+UN_CONSOLIDATED,UN-910397,Abdullah Khoury,INDIVIDUAL,"Khoury, Abdullah",CU,UN-1718,Acting for or on behalf of a previously designated entity in Cuba.
+OFAC_SDN,910398,Choe Anatolyevich Jong-Un,INDIVIDUAL,"Choe Jong-Un|Jong-Un, Choe|C. Jong-Un",CD,DPRK3,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910399,Tundra Metals N.V.,ENTITY,Tundra Metals|TMN Metals,BY,DPRK4,Facilitated sanctions evasion using front companies registered in Belarus.
+OFAC_SDN,910400,Ferro Aviation Corporation,ENTITY,,CD,IRAN-CON-ARMS-EO,Designated for operating in the technology sector of the the Democratic Republic of the Congo economy.
+OFAC_SDN,910401,Caspian Technologies PLC,ENTITY,Caspian Technologies|CTP Technologies,VE,TCO|SDGT,Involved in the procurement of controlled goods routed through Venezuela.
+OFAC_SDN,910402,Bolivar Refining Corporation,ENTITY,Bolivar Refining,LY,SYRIA,Facilitated sanctions evasion using front companies registered in Libya.
+OFAC_SDN,910403,Yenisei Capital GmbH,ENTITY,Yenisei Capital|YCG Capital,SO,SYRIA|IFSR,Designated for operating in the energy sector of the Somalia economy.
+OFAC_SDN,910404,Euphrates Industries Group,ENTITY,Euphrates Industries,YE,UKRAINE-EO13662,Designated for operating in the metals and mining sector of the Yemen economy.
+OFAC_SDN,910405,Baltic Trading LLC,ENTITY,BTL Trading,VE,VENEZUELA,Acting for or on behalf of a previously designated entity in Venezuela.
+UN_CONSOLIDATED,UN-910406,Rakhine Mining B.V.,ENTITY,,CN|TR,UN-1267,"Owned or controlled, directly or indirectly, by a blocked person."
+UN_CONSOLIDATED,UN-910407,Khatam Investments Pvt Ltd,ENTITY,Khatam Investments Pvt,KP,UN-1988,Provided material support to a designated shipping network.
+OFAC_SDN,910408,Bashar Borisovich Morozov,INDIVIDUAL,"Bashar Morozov|Morozov, Bashar|B. Morozov",YE,GLOMAG,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910409,Mikhail Nikolaevich Khoury,INDIVIDUAL,"Mikhail Khoury|Khoury, Mikhail",CU,SDGT,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910410,Golden Triangle Bank Pvt Ltd,ENTITY,Golden Triangle Bank Pvt,ML|SD,BURMA-EO14014,Acting for or on behalf of a previously designated entity in Mali.
+OFAC_SDN,910411,Javad Anatolyevich Nazarov,INDIVIDUAL,Javad Nazarov,SO,UKRAINE-EO13662,Provided material support to a designated shipping network.
+OFAC_SDN,910412,Andes Logistics N.V.,ENTITY,ALN Logistics,LY|AF,GLOMAG,Involved in the procurement of controlled goods routed through Libya.
+OFAC_SDN,910413,Nikolai Sokolov,INDIVIDUAL,N. Sokolov,CN,UKRAINE-EO13662,Provided material support to a designated shipping network.
+OFAC_SDN,910414,Rakhine Engineering Company,ENTITY,,SY,SDGT,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910415,Andrei Lebedev,INDIVIDUAL,"Lebedev, Andrei",AF,SOMALIA,Provided material support to a designated shipping network.
+OFAC_SDN,910416,Pavel Morozov,INDIVIDUAL,"Morozov, Pavel|P. Morozov",SY,RUSSIA-EO14024,Involved in the procurement of controlled goods routed through Syria.
+OFAC_SDN,910417,Sevastopol Metals N.V.,ENTITY,Sevastopol Metals|SMN Metals,KP,GLOMAG,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910418,Pak Nikolaevich Orlov,INDIVIDUAL,"Pak Orlov|Orlov, Pak|P. Orlov",ML,RUSSIA-EO14024,Involved in the procurement of controlled goods routed through Mali.
+OFAC_SDN,910419,Reza Borisovich Al-Hassan,INDIVIDUAL,"Reza Al-Hassan|Al-Hassan, Reza|R. Al-Hassan",LY,LIBYA3,Designated for operating in the defence sector of the Libya economy.
+OFAC_SDN,910420,Bandar Shipping Pvt Ltd,ENTITY,BSP Pvt,IR,YEMEN,Provided material support to a designated shipping network.
+OFAC_SDN,910421,Yusuf Vasilyevich Haddad,INDIVIDUAL,Yusuf Haddad|Y. Haddad,PA,SOMALIA,Provided material support to a designated shipping network.
+OFAC_SDN,910422,Kolyma Bank S.A.,ENTITY,Kolyma Bank|KBS Bank,LY|CU,RUSSIA-EO14024|DPRK4,Provided material support to a designated shipping network.
+OFAC_SDN,910423,Delta Petrochemical B.V.,ENTITY,Delta Petrochemical,IQ|IQ,SYRIA|DPRK3,Provided material support to a designated shipping network.
+UN_CONSOLIDATED,UN-910424,Rami Nikolaevich Tabatabai,INDIVIDUAL,"Rami Tabatabai|Tabatabai, Rami|R. Tabatabai",YE,UN-1988,Designated for operating in the energy sector of the Yemen economy.
+OFAC_SDN,910425,Marina Anatolyevich Yong-Chol,INDIVIDUAL,"Marina Yong-Chol|Yong-Chol, Marina|M. Yong-Chol",IR,SDGT,Designated for operating in the metals and mining sector of the Iran economy.
+OFAC_SDN,910426,Javad Borisovich Zaw,INDIVIDUAL,Javad Zaw,IR,UKRAINE-EO13662,Involved in the procurement of controlled goods routed through Iran.
+OFAC_SDN,910427,Novoros Maritime Pte Ltd,ENTITY,Novoros Maritime Pte,VE,SOMALIA|DPRK3,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910428,Min Rodriguez,INDIVIDUAL,"Rodriguez, Min",MM,BURMA-EO14014,Involved in the procurement of controlled goods routed through Myanmar.
+OFAC_SDN,910429,Zarya Insurance JSC,ENTITY,Zarya Insurance|ZIJ Insurance,TR,LIBYA3,Acting for or on behalf of a previously designated entity in Turkiye.
+OFAC_SDN,910430,Reza Nasser,INDIVIDUAL,,CY,TCO,Designated for operating in the metals and mining sector of the Cyprus economy.
+OFAC_SDN,910431,Makhach Machinery PLC,ENTITY,Makhach Machinery|MMP Machinery,CU,UKRAINE-EO13662|RUSSIA-EO14024,Acting for or on behalf of a previously designated entity in Cuba.
+OFAC_SDN,910432,Nestor Ivanovich Kuznetsov,INDIVIDUAL,Nestor Kuznetsov,SY,GLOMAG,Acting for or on behalf of a previously designated entity in Syria.
+OFAC_SDN,910433,Caspian Shipping JSC,ENTITY,Caspian Shipping|CSJ Shipping,TR,BELARUS-EO14038,Acting for or on behalf of a previously designated entity in Turkiye.
+OFAC_SDN,910434,Natalia Ansari,INDIVIDUAL,"Ansari, Natalia",IR,VENEZUELA,Facilitated sanctions evasion using front companies registered in Iran.
+OFAC_SDN,910435,Nikolai Karimov,INDIVIDUAL,,PA,SDNTK,Provided material support to a designated shipping network.
+OFAC_SDN,910436,Vega Resources B.V.,ENTITY,Vega Resources,CU|AF,TCO|RUSSIA-EO14024,Involved in the procurement of controlled goods routed through Cuba.
+OFAC_SDN,910437,Aksai Resources JSC,ENTITY,Aksai Resources,SY|SY,SOMALIA|GLOMAG,Facilitated sanctions evasion using front companies registered in Syria.
+OFAC_SDN,910438,Choe Maduro,INDIVIDUAL,"Maduro, Choe",IR,NPWMD,Designated for operating in the defence sector of the Iran economy.
+UN_CONSOLIDATED,UN-910439,Emerald Maritime LLC,ENTITY,,CN|SD,UN-1988,Facilitated sanctions evasion using front companies registered in China.
+OFAC_SDN,910440,Astrakhan Marine Limited,ENTITY,Astrakhan Marine,MM,DPRK4,Acting for or on behalf of a previously designated entity in Myanmar.
+OFAC_SDN,910441,Nikolai Ivanovich Cabello,INDIVIDUAL,"Nikolai Cabello|Cabello, Nikolai|N. Cabello",ZW,VENEZUELA,Provided material support to a designated shipping network.
+OFAC_SDN,910442,Igor Ivanovich Myint,INDIVIDUAL,Igor Myint|I. Myint,AF,DPRK3,Acting for or on behalf of a previously designated entity in Afghanistan.
+OFAC_SDN,910443,Rangoon Resources Group,ENTITY,Rangoon Resources|RRG Resources,CN|AE,RUSSIA-EO14024,Designated for operating in the energy sector of the China economy.
+OFAC_SDN,910444,Tundra Shipping Corporation,ENTITY,TSC Shipping,MM|CN,NPWMD|TCO,Designated for operating in the financial services sector of the Myanmar economy.
+OFAC_SDN,910445,Mandalay Capital Company,ENTITY,Mandalay Capital,IR,BURMA-EO14014,Facilitated sanctions evasion using front companies registered in Iran.
+OFAC_SDN,910446,Meridian Logistics GmbH,ENTITY,Meridian Logistics,SY,VENEZUELA|UKRAINE-EO13662,Facilitated sanctions evasion using front companies registered in Syria.
+OFAC_SDN,910447,Javad Vasilyevich Al-Hassan,INDIVIDUAL,"Javad Al-Hassan|Al-Hassan, Javad",BY,BURMA-EO14014,Acting for or on behalf of a previously designated entity in Belarus.
+OFAC_SDN,910448,Han Cabello,INDIVIDUAL,"Cabello, Han|H. Cabello",KP,DPRK3,Facilitated sanctions evasion using front companies registered in the DPRK.
+OFAC_SDN,910449,Bolivar Freight Limited,ENTITY,Bolivar Freight|BFL Freight,CU|RU,IRAN-CON-ARMS-EO,Provided material support to a designated shipping network.
+OFAC_SDN,910450,Min Vasilyevich Yong-Chol,INDIVIDUAL,"Min Yong-Chol|Yong-Chol, Min|M. Yong-Chol",LY,SOMALIA,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910452,Ural Industries GmbH,ENTITY,Ural Industries|UIG Industries,SY|IR,CYBER2,Designated for operating in the defence sector of the Syria economy.
+OFAC_SDN,910453,Sepid Freight Company,ENTITY,Sepid Freight|SFC Freight,SD,IRAN-CON-ARMS-EO,Designated for operating in the financial services sector of the Sudan economy.
+OFAC_SDN,910454,Igor Viktorovich Ghorbani,INDIVIDUAL,"Igor Ghorbani|Ghorbani, Igor|I. Ghorbani",TR,BURMA-EO14014,Involved in the procurement of controlled goods routed through Turkiye.
+UN_CONSOLIDATED,UN-910456,Reza Novikov,INDIVIDUAL,"Novikov, Reza|R. Novikov",IQ,UN-2140,Involved in the procurement of controlled goods routed through Iraq.
+OFAC_SDN,910457,Rangoon Industries LLC,ENTITY,,ML,SOMALIA,Acting for or on behalf of a previously designated entity in Mali.
+UN_CONSOLIDATED,UN-910458,Sergei Aung,INDIVIDUAL,"Aung, Sergei",MM,UN-1988,Facilitated sanctions evasion using front companies registered in Myanmar.
+UN_CONSOLIDATED,UN-910459,Tundra Electronics Inc,ENTITY,,AF,UN-1718,Acting for or on behalf of a previously designated entity in Afghanistan.
+OFAC_SDN,910460,Tariq Anatolyevich Sokolov,INDIVIDUAL,"Tariq Sokolov|Sokolov, Tariq|T. Sokolov",PA,LIBYA3,Designated for operating in the defence sector of the Panama economy.
+OFAC_SDN,910461,Sergei Lukashenko,INDIVIDUAL,"Lukashenko, Sergei",LY,IRAQ2,Provided material support to a designated shipping network.
+OFAC_SDN,910462,Novoros Capital GmbH,ENTITY,NCG Capital,IQ,CYBER2|SDGT,Designated for operating in the shipping sector of the Iraq economy.
+OFAC_SDN,910463,Euphrates Holdings B.V.,ENTITY,EHB Holdings,PA|VE,CYBER2,Acting for or on behalf of a previously designated entity in Panama.
+OFAC_SDN,910464,Kerch Energy PLC,ENTITY,,VE|AE,IFSR,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910465,Soe Vasilyevich Makei,INDIVIDUAL,Soe Makei,ML,SDNTK,Designated for operating in the shipping sector of the Mali economy.
+OFAC_SDN,910466,Tariq Vasilyevich Medvedev,INDIVIDUAL,"Tariq Medvedev|Medvedev, Tariq",MM,IRAN-CON-ARMS-EO,Acting for or on behalf of a previously designated entity in Myanmar.
+OFAC_SDN,910467,Havana Commodities Pvt Ltd,ENTITY,,ML,LIBYA3,Acting for or on behalf of a previously designated entity in Mali.
+UN_CONSOLIDATED,UN-910468,Andes Commodities Pte Ltd,ENTITY,Andes Commodities Pte|Andes Commoditeis Pte Ltd,BY,UN-2206,Involved in the procurement of controlled goods routed through Belarus.
+OFAC_SDN,910469,Golden Triangle Mining Pte Ltd,ENTITY,Golden Triangle Mining Pte,ZW,DPRK4,Provided material support to a designated shipping network.
+OFAC_SDN,910470,Euphrates Commodities B.V.,ENTITY,Euphrates Commodities,CY|IQ,SOMALIA,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910471,Zarya Holdings S.A.,ENTITY,Zarya Holdings,KP,IRAQ2|SOMALIA,Facilitated sanctions evasion using front companies registered in the DPRK.
+OFAC_SDN,910472,Karun Resources Company,ENTITY,Karun Resources,SO,NPWMD,Provided material support to a designated shipping network.
+OFAC_SDN,910473,Makhach Commodities LLC,ENTITY,MCL Commodities,RU,LIBYA3,Acting for or on behalf of a previously designated entity in the Russian Federation.
+UN_CONSOLIDATED,UN-910474,Astrakhan Insurance Pte Ltd,ENTITY,Astrakhan Insurance Pte|AIP Pte,IQ,UN-2140,Involved in the procurement of controlled goods routed through Iraq.
+OFAC_SDN,910475,Natalia Ivanovich Khoury,INDIVIDUAL,"Natalia Khoury|Khoury, Natalia",CU,UKRAINE-EO13662,Provided material support to a designated shipping network.
+OFAC_SDN,910476,Tariq Semyonovich Makei,INDIVIDUAL,"Tariq Makei|Makei, Tariq",CD,DPRK4,Involved in the procurement of controlled goods routed through the Democratic Republic of the Congo.
+OFAC_SDN,910477,Amur Petrochemical JSC,ENTITY,APJ Petrochemical,CY,DPRK4,Facilitated sanctions evasion using front companies registered in Cyprus.
+OFAC_SDN,910478,Ural Bank Limited,ENTITY,Ural Bank|UBL Bank,BY,IRAQ2|TCO,Involved in the procurement of controlled goods routed through Belarus.
+OFAC_SDN,910479,Ferro Insurance PLC,ENTITY,Ferro Insurance|FIP Insurance,ZW|CD,NPWMD|DPRK4,Designated for operating in the shipping sector of the Zimbabwe economy.
+OFAC_SDN,910480,Astrakhan Refining N.V.,ENTITY,Astrakhan Refining,LY,IRAN-CON-ARMS-EO,Facilitated sanctions evasion using front companies registered in Libya.
+OFAC_SDN,910481,Ruslan Sokolov,INDIVIDUAL,"Sokolov, Ruslan|R. Sokolov",CN,DPRK3,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910482,Makhach Electronics Pte Ltd,ENTITY,MEP Pte,RU,CYBER2,Designated for operating in the energy sector of the the Russian Federation economy.
+OFAC_SDN,910483,Rangoon Logistics Pte Ltd,ENTITY,Rangoon Logistics Pte|RLP Pte,TR,BELARUS-EO14038,Provided material support to a designated shipping network.
+OFAC_SDN,910484,Sevastopol Maritime B.V.,ENTITY,Sevastopol Maritime,SY,CYBER2|NPWMD,Involved in the procurement of controlled goods routed through Syria.
+OFAC_SDN,910485,Rangoon Energy JSC,ENTITY,Rangoon Energy,IR|SY,YEMEN|BURMA-EO14014,Facilitated sanctions evasion using front companies registered in Iran.
+OFAC_SDN,910486,Baltic Capital S.A.,ENTITY,Baltic Capital,CD|CU,IRAQ2,Involved in the procurement of controlled goods routed through the Democratic Republic of the Congo.
+OFAC_SDN,910487,Volkov Refining PLC,ENTITY,Volkov Refining,IQ|MM,DPRK3|LIBYA3,Facilitated sanctions evasion using front companies registered in Iraq.
+OFAC_SDN,910488,Bandar Machinery GmbH,ENTITY,Bandar Machinery|BMG Machinery,ML|IR,IFSR|SDNTK,Involved in the procurement of controlled goods routed through Mali.
+OFAC_SDN,910489,Kolyma Electronics JSC,ENTITY,KEJ Electronics,PA|LY,DPRK3|SOMALIA,Involved in the procurement of controlled goods routed through Panama.
+OFAC_SDN,910490,Mikhail Karimov,INDIVIDUAL,"Karimov, Mikhail",BY,RUSSIA-EO14024,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910491,Ruslan Ivanovich Orlov,INDIVIDUAL,"Ruslan Orlov|Orlov, Ruslan|R. Orlov",HK,NPWMD,Designated for operating in the energy sector of the Hong Kong SAR economy.
+OFAC_SDN,910492,Rakhine Holdings Limited,ENTITY,Rakhine Holdings,CN,DPRK4|IFSR,Provided material support to a designated shipping network.
+UN_CONSOLIDATED,UN-910493,Hossein Zaw,INDIVIDUAL,,AF,UN-1718,Designated for operating in the energy sector of the Afghanistan economy.
+UN_CONSOLIDATED,UN-910494,Kim Ivanovich Maduro,INDIVIDUAL,Kim Maduro|K. Maduro,CN,UN-1718,"Owned or controlled, directly or indirectly, by a blocked person."
+OFAC_SDN,910495,Ural Chemicals Corporation,ENTITY,Ural Chemicals|UCC Chemicals,CU,TCO,Facilitated sanctions evasion using front companies registered in Cuba.
+UN_CONSOLIDATED,UN-910496,Yusuf Anatolyevich Myint,INDIVIDUAL,"Yusuf Myint|Myint, Yusuf|Y. Myint",RU,UN-2140,Provided material support to a designated shipping network.
+UN_CONSOLIDATED,UN-910497,Nordstream Maritime Group,ENTITY,Nordstream Maritime|NMG Maritime,AF,UN-1988,Acting for or on behalf of a previously designated entity in Afghanistan.
+OFAC_SDN,910498,Nordstream Energy Group,ENTITY,Nordstream Energy,CN,IRAQ2,Facilitated sanctions evasion using front companies registered in China.
+OFAC_SDN,910499,Ural Logistics Limited,ENTITY,ULL Logistics,IQ,VENEZUELA,Designated for operating in the financial services sector of the Iraq economy.
+OFAC_SDN,910500,Volkov Logistics S.A.,ENTITY,VLS Logistics,PA,VENEZUELA,Designated for operating in the financial services sector of the Panama economy.
