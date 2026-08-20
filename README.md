@@ -104,7 +104,7 @@ sequenceDiagram
 
     On->>DB: CALL PKG_RISK_ASSESSMENT.CALC_RISK_SCORE(:id)
     DB-->>On: 0-100 CRA score
-    Note over On: The Java engine scores it too;<br/>a divergence is logged loudly
+    Note over On: The Java engine scores it too, and<br/>a divergence is logged loudly
 
     On->>Scr: POST /screening/screen<br/>entity + every beneficial owner
     Note over Scr: Normalise → block on 3-char token prefixes<br/>→ Jaro-Winkler 0.6 + Levenshtein 0.4

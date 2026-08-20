@@ -118,6 +118,12 @@ jobs:
       - name: Lint
         run: npm run lint
 
+      # A broken diagram fails no build and shows up in no review: GitHub just
+      # renders a parse error where the architecture diagram should be.
+      - name: Check the Mermaid diagrams
+        working-directory: .
+        run: node scripts/check-mermaid.mjs
+
       - name: Test with the coverage gate
         run: npm run test:coverage
 
