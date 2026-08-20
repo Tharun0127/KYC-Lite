@@ -88,7 +88,7 @@ cannot be reverted separately.
 Before requesting review:
 
 - [ ] `make test` passes — both suites, both coverage gates
-- [ ] `make lint` passes — ESLint and `tsc --noEmit`
+- [ ] `make lint` passes — ESLint, `tsc --noEmit` and the Mermaid diagram check
 - [ ] New behaviour has a test that fails without the change
 - [ ] New compliance controls have a test naming the specific error code, not
       just the status

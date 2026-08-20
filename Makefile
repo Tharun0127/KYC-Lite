@@ -98,7 +98,7 @@ test-oracle: ## Only the Testcontainers suite; needs a running Docker daemon
 # -----------------------------------------------------------------------------
 
 .PHONY: lint
-lint: lint-frontend lint-types ## Lint everything
+lint: lint-frontend lint-types check-diagrams ## Lint everything
 
 .PHONY: lint-frontend
 lint-frontend: ## ESLint over the frontend sources
@@ -107,6 +107,10 @@ lint-frontend: ## ESLint over the frontend sources
 .PHONY: lint-types
 lint-types: ## TypeScript type check, without emitting
 	cd frontend && $(NPM) run lint:types
+
+.PHONY: check-diagrams
+check-diagrams: ## Parse every Mermaid diagram in the markdown
+	node scripts/check-mermaid.mjs
 
 .PHONY: sonar
 sonar: ## Run the SonarCloud analysis (needs SONAR_TOKEN)
