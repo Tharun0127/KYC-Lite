@@ -1,0 +1,105 @@
+server:
+  port: 8082
+  shutdown: graceful
+  error:
+    whitelabel:
+      enabled: false
+
+spring:
+  application:
+    name: screening-service
+
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:oracle:thin:@//localhost:1521/XEPDB1}
+    username: ${SPRING_DATASOURCE_USERNAME:kyc_screening}
+    password: ${SPRING_DATASOURCE_PASSWORD:kyc_screening}
+    driver-class-name: oracle.jdbc.OracleDriver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+      connection-timeout: 30000
+      pool-name: screening-pool
+
+  jpa:
+    open-in-view: false
+    hibernate:
+      # Flyway is the single source of truth for the schema. The Oracle integration
+      # tests run with `validate` so entity/DDL drift still fails a build.
+      ddl-auto: none
+    properties:
+      hibernate:
+        jdbc.batch_size: 50
+        order_inserts: true
+        order_updates: true
+        # Collapses the per-result hit lookups on the history endpoint into one
+        # batched query instead of one per row.
+        default_batch_fetch_size: 25
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+
+  threads:
+    virtual:
+      enabled: true
+
+  lifecycle:
+    timeout-per-shutdown-phase: 20s
+
+kyc:
+  screening:
+    discard-below: 85
+    confirmed-at: 95
+    sample-csv: classpath:watchlist/ofac-sdn-sample.csv
+    ofac-sdn-url: https://sanctionslist.ofac.treas.gov/Home/SdnList
+    download-timeout-seconds: 20
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: when-authorized
+  health:
+    livenessstate:
+      enabled: true
+    readinessstate:
+      enabled: true
+  info:
+    env:
+      enabled: true
+
+info:
+  app:
+    name: KYC-Lite Screening Service
+    description: Sanctions watchlist storage and fuzzy name matching
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: alpha
+  api-docs:
+    path: /v3/api-docs
+
+logging:
+  level:
+    com.kyclite: INFO
+    org.hibernate.orm.jdbc.bind: WARN
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%X{traceId:-}] %logger{36} - %msg%n"
+
+---
+# Deployed under docker compose; the datasource arrives as environment variables.
+spring:
+  config:
+    activate:
+      on-profile: docker
+
+logging:
+  level:
+    com.kyclite: INFO

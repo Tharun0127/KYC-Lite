@@ -1,0 +1,13 @@
+# Testcontainers profile. The datasource is supplied by @DynamicPropertySource;
+# ddl-auto=validate asserts that the Flyway DDL and the JPA entities agree.
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+  threads:
+    virtual:
+      enabled: false

@@ -1,0 +1,268 @@
+name: CI
+
+# Runs on every push to a long-lived branch and on every pull request. The
+# image push at the end is deliberately restricted to develop and main: a
+# feature branch should be verified, not published.
+on:
+  push:
+    branches: [main, develop]
+    tags: ['v*']
+  pull_request:
+    branches: [main, develop]
+  workflow_dispatch:
+
+env:
+  JAVA_VERSION: '21'
+  NODE_VERSION: '22'
+  REGISTRY: ghcr.io
+
+# A second push to the same branch supersedes the first; there is no value in
+# finishing a build for a commit nobody will deploy.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # ---------------------------------------------------------------------------
+  # Backend: unit tests, H2-backed integration tests, and the Oracle
+  # Testcontainers suite. GitHub runners have a Docker daemon, so the Oracle
+  # tests that self-disable locally do run here.
+  # ---------------------------------------------------------------------------
+  backend:
+    name: Backend build and test
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Sonar needs the full history to attribute issues to the commit that
+          # introduced them.
+          fetch-depth: 0
+
+      - name: Set up JDK ${{ env.JAVA_VERSION }}
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ env.JAVA_VERSION }}
+          # Caches ~/.m2/repository keyed on the POMs.
+          cache: maven
+
+      - name: Build, test and enforce the coverage gate
+        run: mvn -B -f backend/pom.xml verify
+
+      - name: Publish test results
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: backend-test-reports
+          path: |
+            backend/*/target/surefire-reports/**
+            backend/*/target/failsafe-reports/**
+          retention-days: 7
+
+      - name: Publish coverage reports
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: backend-coverage
+          path: backend/*/target/site/jacoco/**
+          retention-days: 7
+
+      - name: Summarise coverage
+        if: always()
+        run: |
+          {
+            echo "### Backend coverage"
+            echo
+            echo "| Module | Line coverage |"
+            echo "| --- | --- |"
+            for csv in backend/*/target/site/jacoco/jacoco.csv; do
+              [ -f "$csv" ] || continue
+              module=$(echo "$csv" | cut -d/ -f2)
+              pct=$(awk -F, 'NR>1 {miss+=$8; cov+=$9} END {if (miss+cov>0) printf "%.1f%%", cov*100/(miss+cov); else print "n/a"}' "$csv")
+              echo "| $module | $pct |"
+            done
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  # ---------------------------------------------------------------------------
+  # Frontend: type check, lint, tests with the coverage gate, production build.
+  # ---------------------------------------------------------------------------
+  frontend:
+    name: Frontend build and test
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    defaults:
+      run:
+        working-directory: frontend
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node ${{ env.NODE_VERSION }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      # `npm ci` rather than `npm install`: it installs exactly the lockfile and
+      # fails if package.json and the lockfile have drifted apart.
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Type check
+        run: npm run lint:types
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Test with the coverage gate
+        run: npm run test:coverage
+
+      - name: Production build
+        run: npm run build
+
+      - name: Publish coverage report
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: frontend-coverage
+          path: frontend/coverage/**
+          retention-days: 7
+
+      - name: Publish the bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: frontend-dist
+          path: frontend/dist/**
+          retention-days: 7
+
+  # ---------------------------------------------------------------------------
+  # SonarCloud. Skipped without a token, so a fork can still run the pipeline.
+  # ---------------------------------------------------------------------------
+  sonar:
+    name: SonarCloud analysis
+    runs-on: ubuntu-latest
+    needs: [backend, frontend]
+    timeout-minutes: 20
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up JDK ${{ env.JAVA_VERSION }}
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ env.JAVA_VERSION }}
+          cache: maven
+
+      - name: Restore backend coverage
+        uses: actions/download-artifact@v4
+        with:
+          name: backend-coverage
+          path: backend
+
+      - name: Restore frontend coverage
+        uses: actions/download-artifact@v4
+        with:
+          name: frontend-coverage
+          path: frontend/coverage
+
+      - name: Analyse
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -z "$SONAR_TOKEN" ]; then
+            echo "SONAR_TOKEN is not configured; skipping the analysis." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          mvn -B -f backend/pom.xml verify sonar:sonar -DskipTests \
+            -Dsonar.host.url=https://sonarcloud.io
+
+  # ---------------------------------------------------------------------------
+  # Images. Built with buildx for layer caching, and only pushed from a
+  # long-lived branch or a tag.
+  # ---------------------------------------------------------------------------
+  images:
+    name: Build and push images
+    runs-on: ubuntu-latest
+    needs: [backend, frontend]
+    timeout-minutes: 40
+    permissions:
+      contents: read
+      packages: write
+
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: onboarding-service
+            dockerfile: backend/onboarding-service/Dockerfile
+          - name: screening-service
+            dockerfile: backend/screening-service/Dockerfile
+          - name: nginx
+            dockerfile: nginx/Dockerfile
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Log in to GHCR
+        if: github.event_name != 'pull_request'
+        uses: docker/login-action@v3
+        with:
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Derive tags
+        id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: ${{ env.REGISTRY }}/${{ github.repository }}/${{ matrix.name }}
+          tags: |
+            type=ref,event=branch
+            type=ref,event=pr
+            type=semver,pattern={{version}}
+            type=sha,format=short
+
+      - name: Build and push
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: ${{ matrix.dockerfile }}
+          # Pull requests build to prove the Dockerfile still works, but publish
+          # nothing.
+          push: ${{ github.event_name != 'pull_request' }}
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          cache-from: type=gha,scope=${{ matrix.name }}
+          cache-to: type=gha,mode=max,scope=${{ matrix.name }}
+
+  # ---------------------------------------------------------------------------
+  # A last gate the branch protection rule can point at, so it does not have to
+  # name every job above.
+  # ---------------------------------------------------------------------------
+  verify:
+    name: CI complete
+    runs-on: ubuntu-latest
+    needs: [backend, frontend, images]
+    if: always()
+    steps:
+      - name: Check the results
+        run: |
+          if [ "${{ needs.backend.result }}" != "success" ] \
+            || [ "${{ needs.frontend.result }}" != "success" ] \
+            || [ "${{ needs.images.result }}" != "success" ]; then
+            echo "One or more jobs failed."
+            exit 1
+          fi
+          echo "All jobs passed."

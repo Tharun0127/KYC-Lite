@@ -1,0 +1,170 @@
+/*
+ * Design tokens and base styles.
+ *
+ * The palette is deliberately narrow and desaturated: this is an internal compliance
+ * tool, and the only colour that should draw the eye is a risk rating or a sanctions
+ * hit. Everything else is greyscale so that when something is red, it means something.
+ *
+ * The risk colours are chosen to keep a contrast ratio of at least 4.5:1 against their
+ * own backgrounds, and every one of them is paired with a text label -- colour is never
+ * the only thing carrying the meaning.
+ */
+
+:root {
+  /* Neutrals */
+  --colour-canvas: #f4f6f8;
+  --colour-surface: #ffffff;
+  --colour-surface-sunken: #eef1f4;
+  --colour-border: #d6dce2;
+  --colour-border-strong: #b6c0c9;
+  --colour-text: #17222d;
+  --colour-text-muted: #5a6772;
+  --colour-text-inverse: #f5f7fa;
+
+  /* Brand: a single deep navy, used for primary actions and the masthead. */
+  --colour-primary: #1f3a5f;
+  --colour-primary-hover: #162c49;
+  --colour-primary-subtle: #e7edf4;
+  --colour-focus: #2f6fb5;
+
+  /* Risk bands */
+  --colour-risk-low: #1f6b44;
+  --colour-risk-low-bg: #e6f2ea;
+  --colour-risk-medium: #8a5a00;
+  --colour-risk-medium-bg: #fbf1dc;
+  --colour-risk-high: #a02020;
+  --colour-risk-high-bg: #fbe9e9;
+
+  /* Status */
+  --colour-neutral-bg: #eaeef2;
+  --colour-success: #1f6b44;
+  --colour-danger: #a02020;
+  --colour-danger-bg: #fbe9e9;
+  --colour-warning: #8a5a00;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  --radius-sm: 3px;
+  --radius-md: 6px;
+
+  --shadow-card: 0 1px 2px rgba(23, 34, 45, 0.06), 0 1px 3px rgba(23, 34, 45, 0.04);
+
+  --font-sans: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+
+  --layout-max: 1200px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--colour-canvas);
+  color: var(--colour-text);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+h1 {
+  font-size: var(--text-xl);
+}
+
+h2 {
+  font-size: var(--text-lg);
+}
+
+h3 {
+  font-size: var(--text-md);
+}
+
+p {
+  margin: 0 0 var(--space-3);
+}
+
+a {
+  color: var(--colour-focus);
+}
+
+/*
+ * A visible focus ring on every interactive element, always. Removing it is the single
+ * most common accessibility regression in an internal tool, so it is set once here
+ * rather than per component.
+ */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--colour-focus);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+/* Visually hidden but available to assistive technology. */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Skip link: the first tab stop on every page. */
+.skip-link {
+  position: absolute;
+  left: var(--space-4);
+  top: -3rem;
+  z-index: 100;
+  padding: var(--space-2) var(--space-4);
+  background: var(--colour-primary);
+  color: var(--colour-text-inverse);
+  border-radius: var(--radius-sm);
+  transition: top 120ms ease-in;
+}
+
+.skip-link:focus {
+  top: var(--space-4);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

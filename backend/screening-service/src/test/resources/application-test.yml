@@ -1,0 +1,35 @@
+# Fast test profile: H2 in Oracle compatibility mode, schema generated from the
+# entity model. Flyway's migrations are Oracle-specific and are exercised by the
+# Testcontainers suite (*OracleIT) instead, which also runs with ddl-auto=validate
+# so entity/DDL drift still fails a build.
+spring:
+  datasource:
+    url: jdbc:h2:mem:screening;MODE=Oracle;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+    properties:
+      hibernate:
+        default_batch_fetch_size: 25
+  flyway:
+    enabled: false
+  threads:
+    virtual:
+      enabled: false
+
+kyc:
+  screening:
+    discard-below: 85
+    confirmed-at: 95
+    sample-csv: classpath:watchlist/ofac-sdn-sample.csv
+    ofac-sdn-url: http://localhost:1/unused
+    download-timeout-seconds: 2
+
+logging:
+  level:
+    com.kyclite: INFO
+    org.springframework.test: WARN

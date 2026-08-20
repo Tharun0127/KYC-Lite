@@ -1,0 +1,130 @@
+# =============================================================================
+# KYC-Lite: the whole stack.
+#
+#   docker compose up --build
+#
+# Brings up Oracle, both services and NGINX. Only NGINX publishes a port; the
+# services and the database are reachable only on the internal network, which
+# is the same shape as a real deployment and stops anything bypassing the edge.
+#
+# `depends_on: condition: service_healthy` matters here. Oracle takes the better
+# part of a minute to open, and a service that starts before it does will fail
+# its migrations and exit. The healthchecks make the ordering real rather than
+# hopeful.
+# =============================================================================
+
+name: kyc-lite
+
+services:
+  oracle:
+    # Pinned to Oracle XE 21. If this image will not start on a given host,
+    # gvenzl/oracle-free:23-slim is a drop-in replacement -- see the README.
+    image: gvenzl/oracle-xe:21-slim
+    container_name: kyc-oracle
+    environment:
+      ORACLE_PASSWORD: ${ORACLE_PASSWORD:-oracle}
+      ORACLE_DATABASE: XEPDB1
+      APP_USER: kyc_app
+      APP_USER_PASSWORD: kyc_app
+    volumes:
+      # Runs once on an empty data directory: creates one schema per service.
+      - ./oracle-init:/container-entrypoint-initdb.d:ro
+      - oracle-data:/opt/oracle/oradata
+    healthcheck:
+      # The image ships this script; it reports healthy only once the database
+      # is open and accepting connections, not merely once the process exists.
+      test: ["CMD", "healthcheck.sh"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+      start_period: 90s
+    networks: [kyc-net]
+    restart: unless-stopped
+
+  screening-service:
+    build:
+      context: .
+      dockerfile: backend/screening-service/Dockerfile
+    image: kyc-lite/screening-service:1.0.0
+    container_name: kyc-screening
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:oracle:thin:@//oracle:1521/XEPDB1
+      SPRING_DATASOURCE_USERNAME: kyc_screening
+      SPRING_DATASOURCE_PASSWORD: kyc_screening
+      SPRING_PROFILES_ACTIVE: ${SPRING_PROFILES_ACTIVE:-docker}
+    depends_on:
+      oracle:
+        condition: service_healthy
+    healthcheck:
+      # Readiness rather than liveness: this reports whether the service can
+      # actually serve, which is what onboarding needs before it starts calling.
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost:8082/actuator/health/readiness"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 45s
+    networks: [kyc-net]
+    restart: unless-stopped
+
+  onboarding-service:
+    build:
+      context: .
+      dockerfile: backend/onboarding-service/Dockerfile
+    image: kyc-lite/onboarding-service:1.0.0
+    container_name: kyc-onboarding
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:oracle:thin:@//oracle:1521/XEPDB1
+      SPRING_DATASOURCE_USERNAME: kyc_onboarding
+      SPRING_DATASOURCE_PASSWORD: kyc_onboarding
+      SPRING_PROFILES_ACTIVE: ${SPRING_PROFILES_ACTIVE:-docker}
+      KYC_SCREENING_BASE_URL: http://screening-service:8082
+      # Overridden in any real environment. A committed signing key that reaches
+      # a deployment is the classic way this shortcut becomes an incident.
+      KYC_JWT_SECRET: ${KYC_JWT_SECRET:-}
+      # NGINX serves the bundle from the same origin, so no cross-origin request
+      # is expected; the development server on port 3000 is the exception.
+      KYC_CORS_ALLOWED_ORIGINS: ${KYC_CORS_ALLOWED_ORIGINS:-http://localhost:3000}
+    depends_on:
+      oracle:
+        condition: service_healthy
+      screening-service:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost:8081/actuator/health/readiness"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 45s
+    networks: [kyc-net]
+    restart: unless-stopped
+
+  nginx:
+    build:
+      context: .
+      dockerfile: nginx/Dockerfile
+    image: kyc-lite/nginx:1.0.0
+    container_name: kyc-nginx
+    ports:
+      - "${KYC_HTTP_PORT:-8080}:80"
+    depends_on:
+      onboarding-service:
+        condition: service_healthy
+      screening-service:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost/healthz"]
+      interval: 15s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    networks: [kyc-net]
+    restart: unless-stopped
+
+networks:
+  kyc-net:
+    driver: bridge
+
+volumes:
+  # Named rather than anonymous, so a `docker compose down` keeps the seeded
+  # demo data and only `down -v` discards it.
+  oracle-data:

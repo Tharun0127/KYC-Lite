@@ -1,0 +1,22 @@
+# Testcontainers profile. The datasource comes from @DynamicPropertySource; ddl-auto is
+# `validate` so a drift between the Flyway DDL and the JPA entities fails the build.
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+  sql:
+    init:
+      mode: never
+  threads:
+    virtual:
+      enabled: false
+
+kyc:
+  risk:
+    engine: PLSQL
+  jwt:
+    secret: oracle-integration-test-signing-key-32-bytes-plus
