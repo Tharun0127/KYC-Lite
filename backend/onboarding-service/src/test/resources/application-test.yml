@@ -1,0 +1,78 @@
+# Fast test profile: H2 in Oracle compatibility mode with the schema generated from the
+# entity model.
+#
+# The reference data is loaded by replaying the very same Flyway files the Oracle build
+# uses, so there is one source of truth for country and industry risk. Those two
+# migrations contain nothing but plain INSERT statements for exactly this reason.
+#
+# The CRA runs on the Java engine here because there is no PL/SQL package to call; the
+# Oracle suite runs against PKG_RISK_ASSESSMENT and PlSqlJavaRiskParityOracleIT proves
+# the two agree.
+spring:
+  datasource:
+    url: jdbc:h2:mem:onboarding;MODE=Oracle;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: false
+    # Without this the data script would run before Hibernate creates the tables.
+    defer-datasource-initialization: true
+    properties:
+      hibernate:
+        default_batch_fetch_size: 25
+        # GraphQlApiIntegrationTest counts statements to prove the batch mappings work.
+        generate_statistics: true
+  sql:
+    init:
+      mode: always
+      data-locations:
+        - classpath:db/migration/V2__reference_data_countries.sql
+        - classpath:db/migration/V3__reference_data_industries.sql
+  flyway:
+    enabled: false
+  graphql:
+    schema:
+      locations: classpath:graphql/
+  threads:
+    virtual:
+      enabled: false
+
+kyc:
+  risk:
+    engine: JAVA
+  screening-client:
+    # Overridden per test class by @DynamicPropertySource; the unreachable default keeps
+    # a test that forgets to stub the screening service from reaching a real service.
+    base-url: http://localhost:1
+    connect-timeout: 2s
+    read-timeout: 5s
+  jwt:
+    secret: test-signing-key-at-least-thirty-two-bytes-long
+    ttl: 1h
+    issuer: kyc-lite
+
+resilience4j:
+  circuitbreaker:
+    instances:
+      screening:
+        sliding-window-size: 4
+        minimum-number-of-calls: 2
+        failure-rate-threshold: 50
+        # Long enough that an open breaker stays open for the duration of a test.
+        # Each test resets the breaker explicitly, so nothing depends on it expiring.
+        wait-duration-in-open-state: 60s
+        permitted-number-of-calls-in-half-open-state: 1
+        automatic-transition-from-open-to-half-open-enabled: false
+  retry:
+    instances:
+      screening:
+        max-attempts: 2
+        wait-duration: 10ms
+
+logging:
+  level:
+    com.kyclite: INFO
+    org.springframework.test: WARN
