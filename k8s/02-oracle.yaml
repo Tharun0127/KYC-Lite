@@ -1,0 +1,136 @@
+# =============================================================================
+# Oracle XE.
+#
+# A StatefulSet rather than a Deployment: the database has identity and state,
+# and a rolling replacement that briefly runs two pods against one volume would
+# corrupt it. The headless Service gives the pod a stable DNS name.
+#
+# This is a single-instance database for a demonstration. A production Oracle
+# would be an external managed instance or a RAC cluster, not a pod.
+# =============================================================================
+apiVersion: v1
+kind: Service
+metadata:
+  name: oracle
+  namespace: kyc-lite
+  labels:
+    app.kubernetes.io/name: oracle
+    app.kubernetes.io/part-of: kyc-lite
+spec:
+  clusterIP: None
+  selector:
+    app.kubernetes.io/name: oracle
+  ports:
+    - name: listener
+      port: 1521
+      targetPort: 1521
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: oracle-init
+  namespace: kyc-lite
+data:
+  01-create-schemas.sql: |
+    -- One Oracle user per service, so the boundary between them is enforced by
+    -- the database and not merely by convention.
+    ALTER SESSION SET CONTAINER = XEPDB1;
+
+    CREATE USER kyc_onboarding IDENTIFIED BY "&1"
+        DEFAULT TABLESPACE USERS QUOTA UNLIMITED ON USERS;
+    GRANT CREATE SESSION, CREATE TABLE, CREATE SEQUENCE, CREATE VIEW,
+          CREATE PROCEDURE, CREATE TRIGGER, CREATE TYPE TO kyc_onboarding;
+
+    CREATE USER kyc_screening IDENTIFIED BY "&2"
+        DEFAULT TABLESPACE USERS QUOTA UNLIMITED ON USERS;
+    GRANT CREATE SESSION, CREATE TABLE, CREATE SEQUENCE, CREATE VIEW,
+          CREATE PROCEDURE, CREATE TRIGGER, CREATE TYPE TO kyc_screening;
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: oracle
+  namespace: kyc-lite
+  labels:
+    app.kubernetes.io/name: oracle
+    app.kubernetes.io/part-of: kyc-lite
+spec:
+  serviceName: oracle
+  replicas: 1
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: oracle
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: oracle
+        app.kubernetes.io/part-of: kyc-lite
+    spec:
+      # Oracle takes its time opening the database; giving it a generous grace
+      # period on shutdown avoids a SIGKILL mid-checkpoint.
+      terminationGracePeriodSeconds: 120
+      containers:
+        - name: oracle
+          image: gvenzl/oracle-xe:21-slim
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: listener
+              containerPort: 1521
+          env:
+            - name: ORACLE_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: kyc-secrets
+                  key: ORACLE_PASSWORD
+            - name: ORACLE_DATABASE
+              value: XEPDB1
+            - name: APP_USER
+              value: kyc_app
+            - name: APP_USER_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: kyc-secrets
+                  key: ORACLE_PASSWORD
+          volumeMounts:
+            - name: oracle-data
+              mountPath: /opt/oracle/oradata
+            - name: init-scripts
+              mountPath: /container-entrypoint-initdb.d
+              readOnly: true
+          # The image ships healthcheck.sh, which reports ready only once the
+          # database is open rather than once the process exists.
+          readinessProbe:
+            exec:
+              command: ["healthcheck.sh"]
+            initialDelaySeconds: 60
+            periodSeconds: 10
+            timeoutSeconds: 10
+            failureThreshold: 30
+          livenessProbe:
+            exec:
+              command: ["healthcheck.sh"]
+            # Long start-up window: a cold Oracle must not be killed for being
+            # slow to open.
+            initialDelaySeconds: 180
+            periodSeconds: 30
+            timeoutSeconds: 15
+            failureThreshold: 5
+          resources:
+            requests:
+              cpu: "500m"
+              memory: "2Gi"
+            limits:
+              cpu: "2"
+              memory: "4Gi"
+      volumes:
+        - name: init-scripts
+          configMap:
+            name: oracle-init
+  volumeClaimTemplates:
+    - metadata:
+        name: oracle-data
+      spec:
+        accessModes: ["ReadWriteOnce"]
+        resources:
+          requests:
+            storage: 10Gi

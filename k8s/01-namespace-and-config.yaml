@@ -1,0 +1,63 @@
+# =============================================================================
+# Namespace, configuration and secrets.
+#
+# Applied first: everything else references the namespace, and the Deployments
+# will not start without the ConfigMap and Secret they mount.
+# =============================================================================
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: kyc-lite
+  labels:
+    app.kubernetes.io/part-of: kyc-lite
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: kyc-config
+  namespace: kyc-lite
+  labels:
+    app.kubernetes.io/part-of: kyc-lite
+data:
+  # Non-secret configuration. Credentials live in the Secret alongside; nothing
+  # here would matter if it were read.
+  SPRING_PROFILES_ACTIVE: "docker"
+  SPRING_DATASOURCE_URL: "jdbc:oracle:thin:@//oracle:1521/XEPDB1"
+  KYC_SCREENING_BASE_URL: "http://screening-service:8082"
+  # NGINX serves the bundle from the same origin, so no cross-origin request is
+  # expected in a deployed cluster.
+  KYC_CORS_ALLOWED_ORIGINS: "http://kyc-lite.local"
+---
+# -----------------------------------------------------------------------------
+# Secret template.
+#
+# Committed with placeholder values so the manifest set is complete and
+# `kubectl apply -k` works out of the box for a local demonstration. In any real
+# cluster this file is replaced by a sealed secret or an external secrets
+# operator, and the placeholders below are what a reviewer should notice.
+#
+#   kubectl -n kyc-lite create secret generic kyc-secrets \
+#     --from-literal=ORACLE_PASSWORD='...' \
+#     --from-literal=SPRING_DATASOURCE_PASSWORD_ONBOARDING='...' \
+#     --from-literal=SPRING_DATASOURCE_PASSWORD_SCREENING='...' \
+#     --from-literal=KYC_JWT_SECRET="$(openssl rand -base64 48)" \
+#     --dry-run=client -o yaml | kubectl apply -f -
+# -----------------------------------------------------------------------------
+apiVersion: v1
+kind: Secret
+metadata:
+  name: kyc-secrets
+  namespace: kyc-lite
+  labels:
+    app.kubernetes.io/part-of: kyc-lite
+  annotations:
+    kyc-lite/warning: "Placeholder values. Replace before any non-local use."
+type: Opaque
+stringData:
+  ORACLE_PASSWORD: "change-me-oracle"
+  SPRING_DATASOURCE_USERNAME_ONBOARDING: "kyc_onboarding"
+  SPRING_DATASOURCE_PASSWORD_ONBOARDING: "change-me-onboarding"
+  SPRING_DATASOURCE_USERNAME_SCREENING: "kyc_screening"
+  SPRING_DATASOURCE_PASSWORD_SCREENING: "change-me-screening"
+  # At least 32 bytes; the service refuses shorter keys for HMAC-SHA256.
+  KYC_JWT_SECRET: "change-me-to-a-random-48-byte-value-before-deploying"
